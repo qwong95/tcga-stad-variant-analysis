@@ -1,0 +1,4 @@
+# synthetic only
+Tumor_Sample_Barcode	Hugo_Symbol	Chromosome	Start_Position	End_Position	Reference_Allele	Tumor_Seq_Allele2	Variant_Classification
+TCGA-ZZ-0001-01A	TP53	17	100	100	A	T	Missense_Mutation
+TCGA-ZZ-0002-01A	CDH1	16	200	200	C	T	Silent
