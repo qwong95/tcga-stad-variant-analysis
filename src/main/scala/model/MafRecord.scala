@@ -9,5 +9,8 @@ case class MafRecord(
   referenceAllele: String,
   tumorAllele: String,
   variantClassificationRaw: String,
-  consequence: ConsequenceType
+  consequence: ConsequenceType,
+  annotations: Map[String, String] = Map.empty,
+  source: String = "",
+  lineNumber: Int = 0
 )

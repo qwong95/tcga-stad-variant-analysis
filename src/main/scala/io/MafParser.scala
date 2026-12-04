@@ -32,7 +32,7 @@ object MafParser:
         require(required.forall(index.contains), s"Missing columns in $path: ${required.filterNot(index.contains).mkString(", ")}")
         lines.map { case (line, i) =>
           val cols = line.split("\t", -1)
-          def get(key: String): String = cols.lift(index(key)).getOrElse("").trim
+          def get(key: String): String = index.get(key).flatMap(cols.lift).getOrElse("").trim
           def fail(message: String): Nothing = throw new IllegalArgumentException(s"$path:${i + 1}: $message")
           if required.exists(k => get(k).isEmpty) then fail("Missing required value")
           val start = get("Start_Position").toLongOption.getOrElse(fail("Invalid start"))
@@ -42,7 +42,8 @@ object MafParser:
           val barcode = get("Tumor_Sample_Barcode")
           util.TcgaBarcode.patientId(barcode)
           val vc = get("Variant_Classification")
-          MafRecord(barcode, get("Hugo_Symbol"), s"chr$chr", start, end, get("Reference_Allele"), get("Tumor_Seq_Allele2"), vc, ConsequenceType.fromMafClassification(vc))
+          MafRecord(barcode, get("Hugo_Symbol"), s"chr$chr", start, end, get("Reference_Allele"), get("Tumor_Seq_Allele2"), vc, ConsequenceType.fromMafClassification(vc),
+            Seq("Mutation_Status", "NCBI_Build", "Variant_Type", "HGVSc", "HGVSp_Short", "Transcript_ID", "t_depth", "t_ref_count", "t_alt_count", "SIFT", "PolyPhen", "IMPACT", "COSMIC", "hotspot", "callers", "case_id").map(k => k -> get(k)).toMap, path, i + 1)
         }.toList
       }
     }
