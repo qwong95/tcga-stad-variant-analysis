@@ -10,7 +10,7 @@ import scala.util.Using
 object MafParser:
   private val required = Seq("Tumor_Sample_Barcode", "Hugo_Symbol", "Chromosome", "Start_Position", "End_Position", "Reference_Allele", "Tumor_Seq_Allele2", "Variant_Classification")
 
-  def parseAll(dir: String): List[MafRecord] =
+  def discover(dir: String): List[java.nio.file.Path] =
     val paths = Using.resource(Files.walk(Paths.get(dir))) { stream =>
       stream.iterator().asScala.filter(p => Files.isRegularFile(p)).filter { p =>
         val n = p.toString.toLowerCase(java.util.Locale.ROOT)
@@ -19,7 +19,17 @@ object MafParser:
     }
     require(paths.nonEmpty, s"No MAF files found in $dir")
     println(s"Found ${paths.size} MAF files")
-    paths.flatMap(p => parse(p.toString))
+    paths
+
+  def parseAll(dir: String): List[MafRecord] = discover(dir).flatMap(p => parse(p.toString))
+
+  def inspect(path: String): model.MafFileMetadata =
+    val comments = Using.resource(Files.newInputStream(Paths.get(path))) { raw =>
+      val input = if path.toLowerCase(java.util.Locale.ROOT).endsWith(".gz") then new GZIPInputStream(raw) else raw
+      Using.resource(Source.fromInputStream(input, "UTF-8"))(_.getLines().takeWhile(l => l.trim.startsWith("#") || l.trim.isEmpty).toList)
+    }
+    def value(key: String): String = comments.find(_.startsWith(key + " ")).map(_.drop(key.length).trim).getOrElse("")
+    model.MafFileMetadata(path, value("#tumor.aliquot"), value("#normal.aliquot"), value("#annotation.spec"), parse(path))
 
   def parse(path: String): List[MafRecord] =
     Using.resource(Files.newInputStream(Paths.get(path))) { raw =>
