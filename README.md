@@ -41,3 +41,21 @@ Run `sbt clean compile`, then `sbt "Test / runMain PipelineSmokeTest"`, then `sb
 File QC now includes header-only files and aliquot metadata. Malformed/unreadable inputs fail fast rather than silently skipping them. The observed denominator remains unchanged; resolve empty-file aliquots separately using GDC metadata.
 New tables: input_reconciliation, mutation_count_groups, gene_group_comparison, sensitivity_analysis, cooccurrence, mutation_spectrum (all TSV). Fisher two-sided tests and BH correction are separate for genes (at least five mutated patients) and top-30 gene pairs. Groups use the exploratory 1000-event threshold; associations are descriptive and confounded by mutation count, not driver or subtype evidence. Six-class substitutions are not mutational signatures. Counts are not TMB.
 Install plotting dependencies with `python -m pip install -r requirements.txt`, then `python visualize.py data/processed/v0.4.0 results/figures/v0.4.0`. PNG and SVG outputs are produced. Oncoplot multiple classifications are represented by a separate color.
+
+## v0.5.0 advanced analysis (additive)
+Keep v0.4.0 outputs and raw MAF files. Existing MainPipeline defaults intentionally remain v0.4.0. Run from project root:
+
+```powershell
+sbt clean compile
+sbt "Test / runMain PipelineSmokeTest"
+sbt "Test / runMain AdvancedSmokeTest"
+sbt "runMain pipeline.AdvancedPipeline data/processed/v0.4.0 data/processed/v0.5.0"
+python -m pip install -r requirements.txt
+python scripts/reference_analysis.py --gdc
+python scripts/plot_advanced.py data/processed/v0.5.0 results/figures/v0.5.0
+```
+The advanced Scala entry point fits unpenalized logistic models using log1p of unique focused events excluding the target gene (and both genes for pair models). Gene OR is per unit of log1p background count; pair OR is for presence of gene A predicting gene B. Pair direction is fixed by recurrence ranking. Wald intervals and approximate normal p-values; failed fits are flagged and counted as p=1 for BH. No causal or driver inference; sparse models and residual confounding remain. The gene model tests association with background count, not an independent high-count group effect.
+
+Reference inputs (not bundled): obtain a versioned curated cancer gene list from NCG (https://network-cancer-genes.org/) and save a TSV with unique HGNC symbols in column `Gene` at `data/reference/cancer_genes/cancer_genes.tsv`. Additional annotation columns are retained. Obtain a human Reactome HGNC-symbol GMT from Reactome or a documented Reactome gene-set distribution, save at `data/reference/reactome/reactome.gmt` (pathway ID/name, description, then gene symbols, tab-separated). Record release, URL, retrieval date and symbol mapping in your research notes. Rerun reference_analysis.py after adding both files. It hashes inputs. GDC lookup is optional, preserves raw responses and does not change the 431 observed-patient denominator. Inspect sample type and project before eligibility decisions. No zero-mutation inference from empty MAFs.
+
+Pathway ORA is conditional on observed mutated genes and asks whether curated cancer genes are overrepresented in pathway sets, not whether pathways are significantly mutated relative to the exome. It uses hypergeometric tests and BH across pathways of 10–500 observed genes. Pathway profiles mean at least one qualifying mutation, not biochemical activity. No gene-length or callable-region correction. Reference acquisition/normalization is manual; no external datasets are bundled. Existing v0.4 figures remain available via visualize.py.
