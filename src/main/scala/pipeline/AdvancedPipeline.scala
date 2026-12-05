@@ -12,7 +12,7 @@ object AdvancedPipeline:
     }
   def main(args: Array[String]): Unit =
     val in = args.headOption.getOrElse("data/processed/v0.4.0")
-    val out = args.lift(1).getOrElse("data/processed/v0.5.0")
+    val out = args.lift(1).getOrElse("data/processed/v0.5.1")
     val counts = mutable.Map.empty[String,Int]
     read(s"$in/focused_patient_counts.tsv")(r => counts(r("Patient_ID")) = r("Mutation_Count").toInt)
     val patients = counts.keys.toVector.sorted
@@ -35,7 +35,7 @@ object AdvancedPipeline:
       }.toArray
       LogisticRegression.fit(y,x,if other.isDefined then 2 else 1)
     def output(name: String, ids: Seq[Seq[Any]], fits: Seq[LogisticRegression.Fit], prefix: Seq[String]): Unit =
-      val q = StatisticalAnalysis.bh(fits.map(_.p))
+      val q = StatisticalAnalysis.bh(fits.map(f => if f.status == "ok" then f.p else 1.0))
       TsvWriter.write(out,name,prefix ++ Seq("Beta","SE","OR","CI_low","CI_high","P_value","FDR","Status"),ids.zip(fits).zip(q).map { case ((id,f),adj) =>
         if f.status == "ok" then id ++ Seq(f.beta,f.se,math.exp(f.beta),math.exp(f.beta-1.96*f.se),math.exp(f.beta+1.96*f.se),f.p,adj,f.status)
         else id ++ Seq("NA","NA","NA","NA","NA","NA","NA",f.status)

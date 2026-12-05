@@ -1,2373 +1,2373 @@
-Gene	NCG6_status
-2005-09-01 00:00:00	Candidate
-2006-09-01 00:00:00	Candidate
-2009-09-01 00:00:00	Candidate
-2012-09-01 00:00:00	Candidate
-A1CF	Known
-AADACL4	Candidate
-ABCA10	Candidate
-ABCA13	Candidate
-ABCA7	Candidate
-ABCB1	Candidate
-ABCB5	Candidate
-ABCC5	Candidate
-ABCC9	Candidate
-ABCD1	Candidate
-ABCF2	Candidate
-ABCG8	Candidate
-ABI1	Known
-ABI3	Candidate
-ABL1	Known
-ABL2	Known
-ABLIM2	Candidate
-ACAN	Candidate
-ACD	Candidate
-ACE	Candidate
-ACKR3	Known
-ACO1	Candidate
-ACOXL	Candidate
-ACSL3	Known
-ACSL6	Known
-ACSM1	Candidate
-ACSM2A	Candidate
-ACTB	Candidate
-ACTG1	Candidate
-ACTL6B	Candidate
-ACTL7B	Candidate
-ACVR1	Known
-ACVR1B	Known
-ACVR2A	Known
-ACVR2B	Candidate
-ADAM10	Candidate
-ADAM2	Candidate
-ADAM22	Candidate
-ADAM29	Candidate
-ADAM7	Candidate
-ADAMTS12	Candidate
-ADAMTS17	Candidate
-ADAMTS18	Candidate
-ADAMTS20	Candidate
-ADAMTS3	Candidate
-ADAMTS6	Candidate
-ADAMTS9	Candidate
-ADAMTSL3	Candidate
-ADCK1	Candidate
-ADCY1	Candidate
-ADCY8	Candidate
-ADD2	Candidate
-ADD3	Candidate
-ADGRA1	Candidate
-ADGRB3	Candidate
-ADGRD1	Candidate
-ADGRG4	Candidate
-ADGRL1	Candidate
-ADGRL2	Candidate
-ADGRL3	Candidate
-ADGRV1	Candidate
-ADH1B	Candidate
-ADNP	Candidate
-ADRA1A	Candidate
-AFDN	Known
-AFF1	Known
-AFF2	Candidate
-AFF3	Known
-AFF4	Known
-AFM	Candidate
-AFMID	Candidate
-AGBL2	Candidate
-AGO4	Candidate
-AGTR2	Candidate
-AHCTF1	Candidate
-AHI1	Candidate
-AHNAK	Candidate
-AHNAK2	Candidate
-AJAP1	Candidate
-AJUBA	Candidate
-AKAP11	Candidate
-AKAP13	Candidate
-AKAP6	Candidate
-AKAP8	Candidate
-AKAP9	Known
-AKR1B10	Candidate
-AKT1	Known
-AKT2	Known
-AKT3	Known
-ALB	Candidate
-ALDH2	Known
-ALK	Known
-ALKBH6	Candidate
-ALLC	Candidate
-ALMS1	Candidate
-ALOX12	Candidate
-ALPK2	Candidate
-ALS2CL	Candidate
-AMER1	Known
-AMOTL1	Candidate
-AMPH	Candidate
-AMY2B	Candidate
-ANGPT1	Candidate
-ANK1	Known
-ANK2	Candidate
-ANK3	Candidate
-ANKLE2	Candidate
-ANKRD12	Candidate
-ANKRD17	Candidate
-ANKRD24	Candidate
-ANKRD26	Candidate
-ANKRD36	Candidate
-ANO4	Candidate
-ANPEP	Candidate
-AOX1	Candidate
-APC	Known
-APLNR	Candidate
-APOB	Candidate
-APOBEC2	Candidate
-APOBEC3B	Known
-APOL2	Candidate
-AQP12A	Candidate
-AR	Known
-ARAF	Known
-AREG	Candidate
-ARHGAP26	Known
-ARHGAP28	Candidate
-ARHGAP32	Candidate
-ARHGAP35	Candidate
-ARHGAP4	Candidate
-ARHGAP5	Known
-ARHGEF10	Known
-ARHGEF10L	Known
-ARHGEF12	Known
-ARID1A	Known
-ARID1B	Known
-ARID2	Known
-ARID3B	Candidate
-ARID5B	Candidate
-ARIH1	Candidate
-ARIH2OS	Candidate
-ARMH3	Candidate
-ARNT	Known
-ARNT2	Candidate
-ARPC1B	Candidate
-ARRDC5	Candidate
-ARSD	Candidate
-ASB15	Candidate
-ASH1L	Candidate
-ASL	Candidate
-ASPM	Candidate
-ASPSCR1	Known
-ASTN1	Candidate
-ASTN2	Candidate
-ASXL1	Known
-ASXL2	Known
-ASXL3	Candidate
-ATAD2	Candidate
-ATF1	Known
-ATF7IP	Candidate
-ATG13	Candidate
-ATG2A	Candidate
-ATG7	Candidate
-ATIC	Known
-ATM	Known
-ATP10A	Candidate
-ATP10B	Candidate
-ATP10D	Candidate
-ATP1A1	Known
-ATP2A2	Candidate
-ATP2B3	Known
-ATP2C2	Candidate
-ATP4A	Candidate
-ATP5F1B	Candidate
-ATP6V1B2	Candidate
-ATP8B2	Candidate
-ATR	Known
-ATRX	Known
-ATXN1	Candidate
-ATXN3	Candidate
-ATXN3L	Candidate
-AURKA	Candidate
-AXIN1	Known
-AXIN2	Known
-AZGP1	Candidate
-AZIN1	Candidate
-B2M	Known
-B4GALT3	Candidate
-BABAM1	Candidate
-BABAM2	Candidate
-BANF2	Candidate
-BAP1	Known
-BARD1	Known
-BAX	Known
-BAZ1A	Known
-BAZ2A	Candidate
-BAZ2B	Candidate
-BCL10	Known
-BCL11A	Known
-BCL11B	Known
-BCL2	Known
-BCL2L10	Candidate
-BCL2L11	Candidate
-BCL2L12	Known
-BCL3	Known
-BCL6	Known
-BCL7A	Known
-BCL9	Known
-BCL9L	Known
-BCLAF1	Known
-BCOR	Known
-BCORL1	Known
-BCR	Known
-BHMT2	Candidate
-BICRA	Candidate
-BIRC3	Known
-BIRC6	Known
-BLM	Known
-BMP5	Known
-BMPR1A	Known
-BNC2	Candidate
-BOC	Candidate
-BOK	Candidate
-BPIFB1	Candidate
-BPTF	Candidate
-BRAF	Known
-BRCA1	Known
-BRCA2	Known
-BRCC3	Candidate
-BRD3	Known
-BRD4	Known
-BRD7	Candidate
-BRD8	Candidate
-BRINP3	Candidate
-BRIP1	Known
-BRPF1	Candidate
-BRPF3	Candidate
-BRSK1	Candidate
-BTG1	Known
-BTG2	Candidate
-BTK	Known
-BTLA	Candidate
-BTN3A2	Candidate
-BTNL3	Candidate
-BUB1B	Known
-C10orf113	Candidate
-C15orf48	Candidate
-C15orf65	Known
-C1QL2	Candidate
-C1orf127	Candidate
-C2CD3	Candidate
-C2CD4C	Candidate
-C2CD6	Candidate
-C3	Candidate
-C3orf70	Candidate
-C6orf118	Candidate
-C6orf136	Candidate
-C6orf48	Candidate
-C7orf31	Candidate
-C8orf46	Candidate
-CABIN1	Candidate
-CABLES1	Candidate
-CACHD1	Candidate
-CACNA1A	Candidate
-CACNA1C	Candidate
-CACNA1D	Known
-CACNA1E	Candidate
-CACNA1H	Candidate
-CACNA2D1	Candidate
-CALCR	Candidate
-CALD1	Candidate
-CALR	Known
-CAMKK2	Candidate
-CAMTA1	Known
-CANT1	Known
-CAP2	Candidate
-CARD10	Candidate
-CARD11	Known
-CARD6	Candidate
-CARF	Candidate
-CARNS1	Candidate
-CARS	Known
-CASP3	Known
-CASP8	Known
-CASP9	Known
-CASZ1	Candidate
-CBARP	Candidate
-CBFA2T3	Known
-CBFB	Known
-CBL	Known
-CBLB	Known
-CBLC	Known
-CBWD3	Candidate
-CC2D1A	Candidate
-CCDC102A	Candidate
-CCDC102B	Candidate
-CCDC120	Candidate
-CCDC129	Candidate
-CCDC168	Candidate
-CCDC178	Candidate
-CCDC28A	Candidate
-CCDC6	Known
-CCDC61	Candidate
-CCDC63	Candidate
-CCDC81	Candidate
-CCDC88A	Candidate
-CCER1	Candidate
-CCKBR	Candidate
-CCNB1IP1	Known
-CCNB2	Candidate
-CCNC	Known
-CCND1	Known
-CCND2	Known
-CCND3	Known
-CCNE1	Known
-CCNI	Candidate
-CCNL1	Candidate
-CCNQ	Candidate
-CCR4	Known
-CCR5	Candidate
-CCR7	Known
-CCT6B	Candidate
-CCT8L2	Candidate
-CD163L1	Candidate
-CD1B	Candidate
-CD1D	Candidate
-CD200	Candidate
-CD209	Known
-CD274	Known
-CD28	Known
-CD36	Candidate
-CD3EAP	Candidate
-CD58	Candidate
-CD70	Candidate
-CD74	Known
-CD79A	Known
-CD79B	Known
-CD83	Candidate
-CDC25C	Candidate
-CDC27	Candidate
-CDC42	Candidate
-CDC42BPB	Candidate
-CDC42BPG	Candidate
-CDC73	Known
-CDH1	Known
-CDH10	Known
-CDH11	Known
-CDH12	Candidate
-CDH13	Candidate
-CDH17	Known
-CDH18	Candidate
-CDH19	Candidate
-CDH2	Candidate
-CDH23	Candidate
-CDH24	Candidate
-CDH9	Candidate
-CDHR1	Candidate
-CDHR2	Candidate
-CDHR3	Candidate
-CDK12	Known
-CDK13	Candidate
-CDK14	Candidate
-CDK4	Known
-CDK6	Known
-CDKN1A	Known
-CDKN1B	Known
-CDKN2A	Known
-CDKN2AIP	Candidate
-CDKN2B	Candidate
-CDKN2C	Known
-CDON	Candidate
-CDX2	Known
-CDX4	Candidate
-CDYL	Candidate
-CEBPA	Known
-CELA1	Candidate
-CELF4	Candidate
-CELSR3	Candidate
-CENPF	Candidate
-CENPJ	Candidate
-CEP152	Candidate
-CEP170	Candidate
-CEP76	Candidate
-CEP83	Candidate
-CEP89	Known
-CFAP45	Candidate
-CFAP47	Candidate
-CFAP54	Candidate
-CFAP70	Candidate
-CFAP74	Candidate
-CFHR2	Candidate
-CHCHD7	Known
-CHD1	Candidate
-CHD2	Known
-CHD3	Candidate
-CHD4	Known
-CHD5	Candidate
-CHD6	Candidate
-CHD7	Candidate
-CHD8	Candidate
-CHD9	Candidate
-CHEK2	Known
-CHGA	Candidate
-CHIC2	Known
-CHMP2B	Candidate
-CHPF2	Candidate
-CHPT1	Candidate
-CHST1	Candidate
-CHST10	Candidate
-CHST11	Known
-CIC	Known
-CIITA	Known
-CLASP1	Candidate
-CLASP2	Candidate
-CLCN4	Candidate
-CLCN7	Candidate
-CLEC19A	Candidate
-CLIP1	Known
-CLIP2	Candidate
-CLK3	Candidate
-CLP1	Known
-CLSTN2	Candidate
-CLTC	Known
-CLTCL1	Known
-CMKLR1	Candidate
-CMTR2	Candidate
-CNBD1	Known
-CNBP	Known
-CNGA4	Candidate
-CNKSR1	Candidate
-CNOT1	Candidate
-CNOT3	Known
-CNOT9	Candidate
-CNTLN	Candidate
-CNTN1	Candidate
-CNTN4	Candidate
-CNTN5	Candidate
-CNTN6	Candidate
-CNTNAP1	Candidate
-CNTNAP2	Known
-CNTNAP3	Candidate
-CNTNAP5	Candidate
-CNTRL	Known
-COL11A1	Candidate
-COL12A1	Candidate
-COL14A1	Candidate
-COL1A1	Known
-COL1A2	Candidate
-COL22A1	Candidate
-COL25A1	Candidate
-COL2A1	Known
-COL3A1	Known
-COL4A1	Candidate
-COL4A2	Candidate
-COL5A1	Candidate
-COL5A3	Candidate
-COL6A3	Candidate
-COL6A6	Candidate
-COL7A1	Candidate
-COL9A2	Candidate
-COX6C	Known
-CPEB3	Known
-CPNE1	Candidate
-CPQ	Candidate
-CPS1	Candidate
-CRB1	Candidate
-CREB1	Known
-CREB3L1	Known
-CREB3L2	Known
-CREB3L3	Candidate
-CREB3L4	Candidate
-CREBBP	Known
-CREBZF	Candidate
-CRIPAK	Candidate
-CRLF2	Known
-CRNKL1	Known
-CRTAM	Candidate
-CRTC1	Known
-CRTC3	Known
-CSDE1	Candidate
-CSF1R	Known
-CSF3R	Known
-CSH1	Candidate
-CSMD1	Candidate
-CSMD2	Candidate
-CSMD3	Known
-CSNK1A1	Candidate
-CSNK2A1	Candidate
-CSNK2B	Candidate
-CSPG4	Candidate
-CTCF	Known
-CTDNEP1	Candidate
-CTIF	Candidate
-CTNNA1	Candidate
-CTNNA2	Known
-CTNNA3	Candidate
-CTNNB1	Known
-CTNND1	Known
-CTNND2	Known
-CTSS	Candidate
-CUBN	Candidate
-CUL1	Candidate
-CUL3	Known
-CUL4B	Candidate
-CUL7	Candidate
-CUL9	Candidate
-CUX1	Known
-CX3CR1	Candidate
-CXCR4	Known
-CYFIP1	Candidate
-CYLD	Known
-CYP2A7	Candidate
-CYP2C8	Known
-CYP2C9	Candidate
-CYP2E1	Candidate
-CYP4F22	Candidate
-CYP7B1	Candidate
-CYSLTR2	Known
-DACH1	Candidate
-DACH2	Candidate
-DAO	Candidate
-DAXX	Known
-DAZAP1	Candidate
-DBR1	Candidate
-DCAF1	Candidate
-DCAF12L2	Known
-DCAF4L2	Candidate
-DCC	Known
-DCHS1	Candidate
-DCLK1	Candidate
-DCLRE1C	Candidate
-DCSTAMP	Candidate
-DCTD	Candidate
-DCTN1	Known
-DDB2	Known
-DDIT3	Known
-DDR2	Known
-DDX10	Known
-DDX25	Candidate
-DDX3X	Known
-DDX41	Candidate
-DDX5	Known
-DDX51	Candidate
-DDX55	Candidate
-DDX6	Known
-DDX60L	Candidate
-DEFB115	Candidate
-DEK	Known
-DENND4B	Candidate
-DGCR8	Known
-DGKA	Candidate
-DGKI	Candidate
-DHX30	Candidate
-DHX58	Candidate
-DHX9	Candidate
-DIAPH1	Candidate
-DIAPH2	Candidate
-DICER1	Known
-DIP2C	Candidate
-DIS3	Candidate
-DISP2	Candidate
-DLC1	Candidate
-DLEC1	Candidate
-DLG3	Candidate
-DLK1	Candidate
-DLL1	Candidate
-DMD	Candidate
-DMXL1	Candidate
-DNAAF5	Candidate
-DNAH1	Candidate
-DNAH11	Candidate
-DNAH12	Candidate
-DNAH14	Candidate
-DNAH2	Candidate
-DNAH3	Candidate
-DNAH5	Candidate
-DNAH7	Candidate
-DNAH9	Candidate
-DNAJB1	Known
-DNER	Candidate
-DNM2	Known
-DNMT1	Known
-DNMT3A	Known
-DNMT3B	Candidate
-DOCK2	Candidate
-DOCK4	Candidate
-DOCK8	Candidate
-DOT1L	Candidate
-DPP6	Candidate
-DPY19L3	Candidate
-DPYD	Candidate
-DRD3	Candidate
-DRD5	Candidate
-DROSHA	Known
-DSC1	Candidate
-DSC3	Candidate
-DSE	Candidate
-DSG1	Candidate
-DSG4	Candidate
-DST	Candidate
-DTHD1	Candidate
-DTNA	Candidate
-DTX4	Candidate
-DUSP16	Candidate
-DUSP2	Candidate
-DUSP7	Candidate
-DUSP9	Candidate
-DUXA	Candidate
-DYNC1I1	Candidate
-DYRK1A	Candidate
-DYSF	Candidate
-E2F3	Candidate
-EBF1	Known
-ECT2	Candidate
-ECT2L	Known
-EDAR	Candidate
-EDC4	Candidate
-EDNRB	Candidate
-EED	Known
-EEF1A1	Candidate
-EEF2	Candidate
-EGFR	Known
-EGR2	Candidate
-EGR3	Candidate
-EI24	Candidate
-EIF1AX	Known
-EIF2AK1	Candidate
-EIF2AK4	Candidate
-EIF2S2	Candidate
-EIF3A	Candidate
-EIF3E	Known
-EIF4A1	Candidate
-EIF4A2	Known
-ELAVL2	Candidate
-ELAVL3	Candidate
-ELF1	Candidate
-ELF3	Known
-ELF4	Known
-ELK4	Known
-ELL	Known
-ELMO1	Candidate
-ELN	Known
-ELOC	Candidate
-EMG1	Candidate
-EML4	Known
-ENTPD6	Candidate
-EP300	Known
-EP400	Candidate
-EPAS1	Known
-EPB41L3	Candidate
-EPC1	Candidate
-EPG5	Candidate
-EPHA1	Candidate
-EPHA2	Candidate
-EPHA3	Known
-EPHA4	Candidate
-EPHA5	Candidate
-EPHA6	Candidate
-EPHA7	Known
-EPHB1	Candidate
-EPHB4	Candidate
-EPHB6	Candidate
-EPPK1	Candidate
-EPRS	Candidate
-EPS15	Known
-EPYC	Candidate
-ERBB2	Known
-ERBB3	Known
-ERBB4	Known
-ERBIN	Candidate
-ERC1	Known
-ERCC2	Known
-ERCC3	Known
-ERCC4	Known
-ERF	Candidate
-ERG	Known
-ERRFI1	Candidate
-ESPL1	Candidate
-ESR1	Known
-ESRRG	Candidate
-ETNK1	Known
-ETS1	Candidate
-ETV1	Known
-ETV4	Known
-ETV5	Known
-ETV6	Known
-EVC2	Candidate
-EVPL	Candidate
-EWSR1	Known
-EXOC2	Candidate
-EXOC8	Candidate
-EXPH5	Candidate
-EXT1	Known
-EXT2	Known
-EYA4	Candidate
-EYS	Candidate
-EZH1	Candidate
-EZH2	Known
-EZR	Known
-F5	Candidate
-F8	Candidate
-FAAH2	Candidate
-FAM111B	Candidate
-FAM117A	Candidate
-FAM118B	Candidate
-FAM126B	Candidate
-FAM131B	Known
-FAM133A	Candidate
-FAM135B	Known
-FAM166A	Candidate
-FAM171A1	Candidate
-FAM171B	Candidate
-FAM46C	Known
-FAM46D	Candidate
-FAM47C	Known
-FAM50A	Candidate
-FAM72D	Candidate
-FAM92B	Candidate
-FANCA	Known
-FANCC	Known
-FANCD2	Known
-FANCE	Known
-FANCF	Known
-FANCG	Known
-FANCM	Candidate
-FANK1	Candidate
-FAS	Known
-FAT1	Known
-FAT2	Candidate
-FAT3	Known
-FAT4	Known
-FBLN2	Known
-FBN2	Candidate
-FBXO11	Known
-FBXO28	Candidate
-FBXO31	Candidate
-FBXO32	Candidate
-FBXW7	Known
-FCER1A	Candidate
-FCGR2B	Known
-FCRL1	Candidate
-FCRL4	Known
-FEN1	Known
-FES	Known
-FEV	Known
-FGA	Candidate
-FGF19	Candidate
-FGF2	Candidate
-FGF5	Candidate
-FGFBP1	Candidate
-FGFR1	Known
-FGFR1OP	Known
-FGFR2	Known
-FGFR3	Known
-FGFR4	Known
-FH	Known
-FHIT	Known
-FHOD1	Candidate
-FIP1L1	Known
-FKBP9	Known
-FLCN	Known
-FLG	Candidate
-FLI1	Known
-FLNA	Known
-FLT1	Candidate
-FLT3	Known
-FLT4	Known
-FLYWCH1	Candidate
-FMN2	Candidate
-FMNL3	Candidate
-FMR1	Candidate
-FNBP1	Known
-FOLH1	Candidate
-FOXA1	Known
-FOXA2	Candidate
-FOXB2	Candidate
-FOXE1	Candidate
-FOXK1	Candidate
-FOXK2	Candidate
-FOXL2	Known
-FOXM1	Candidate
-FOXO1	Known
-FOXO3	Known
-FOXO4	Known
-FOXP1	Known
-FOXQ1	Candidate
-FOXR1	Known
-FOXR2	Candidate
-FPR1	Candidate
-FREM2	Candidate
-FRMD7	Candidate
-FRMPD2	Candidate
-FRMPD4	Candidate
-FSCB	Candidate
-FSIP1	Candidate
-FSTL3	Known
-FSTL5	Candidate
-FTCD	Candidate
-FUBP1	Known
-FUK	Candidate
-FUS	Known
-FXR1	Candidate
-FYB2	Candidate
-FYN	Candidate
-FZD1	Candidate
-FZD3	Candidate
-G3BP1	Candidate
-G6PC	Candidate
-GABRA1	Candidate
-GABRA6	Candidate
-GABRB2	Candidate
-GABRG1	Candidate
-GAL3ST1	Candidate
-GALNT13	Candidate
-GAS7	Known
-GATA1	Known
-GATA2	Known
-GATA3	Known
-GBE1	Candidate
-GCSAML	Candidate
-GDF5	Candidate
-GIGYF2	Candidate
-GLI1	Known
-GLI3	Candidate
-GLIPR2	Candidate
-GLIS2	Candidate
-GLRA3	Candidate
-GLT8D2	Candidate
-GLYR1	Candidate
-GML	Candidate
-GMPS	Known
-GNA11	Known
-GNA12	Candidate
-GNA13	Candidate
-GNA14	Candidate
-GNA15	Candidate
-GNAI2	Candidate
-GNAQ	Known
-GNAS	Known
-GNAT1	Candidate
-GNB1	Candidate
-GNPTAB	Candidate
-GOLGA5	Known
-GOLGA6L6	Candidate
-GOPC	Known
-GORASP1	Candidate
-GOT1	Candidate
-GPAM	Candidate
-GPAT4	Candidate
-GPATCH4	Candidate
-GPC3	Known
-GPC5	Known
-GPC6	Candidate
-GPHN	Known
-GPR174	Candidate
-GPR183	Candidate
-GPR32	Candidate
-GPRIN1	Candidate
-GPRIN2	Candidate
-GPS1	Candidate
-GPS2	Candidate
-GPX5	Candidate
-GRB2	Candidate
-GRHPR	Candidate
-GRIA2	Candidate
-GRIA3	Candidate
-GRIK3	Candidate
-GRIN2A	Known
-GRIN2D	Candidate
-GRM1	Candidate
-GRM3	Known
-GRM8	Candidate
-GSDME	Candidate
-GTF2I	Candidate
-GUCY1A2	Candidate
-GUSB	Candidate
-GXYLT1	Candidate
-H1FOO	Candidate
-H2AFV	Candidate
-H3F3A	Known
-H3F3B	Known
-H3F3C	Candidate
-HAVCR1	Candidate
-HCN1	Candidate
-HDAC2	Candidate
-HDAC7	Candidate
-HDAC9	Candidate
-HECTD1	Candidate
-HECW1	Candidate
-HECW2	Candidate
-HELZ2	Candidate
-HEPACAM2	Candidate
-HERC1	Candidate
-HERC2	Candidate
-HERPUD1	Known
-HES1	Candidate
-HEXA	Candidate
-HEY1	Known
-HGF	Candidate
-HHAT	Candidate
-HIF1A	Known
-HIKESHI	Candidate
-HINFP	Candidate
-HIP1	Known
-HIST1H1B	Candidate
-HIST1H1C	Candidate
-HIST1H1D	Candidate
-HIST1H1E	Candidate
-HIST1H2AC	Candidate
-HIST1H2AD	Candidate
-HIST1H2AG	Candidate
-HIST1H2AL	Candidate
-HIST1H2AM	Candidate
-HIST1H2BC	Candidate
-HIST1H2BD	Candidate
-HIST1H2BE	Candidate
-HIST1H2BF	Candidate
-HIST1H2BG	Candidate
-HIST1H2BH	Candidate
-HIST1H2BJ	Candidate
-HIST1H2BK	Candidate
-HIST1H2BO	Candidate
-HIST1H3B	Known
-HIST1H3C	Candidate
-HIST1H3D	Candidate
-HIST1H3G	Candidate
-HIST1H3H	Candidate
-HIST1H4B	Candidate
-HIST1H4D	Candidate
-HIST1H4E	Candidate
-HIST1H4H	Candidate
-HIST1H4I	Known
-HIST2H2AC	Candidate
-HIVEP1	Candidate
-HK3	Candidate
-HLA-A	Known
-HLA-B	Candidate
-HLA-DRB1	Candidate
-HLF	Known
-HMCN1	Candidate
-HMGA1	Known
-HMGA2	Known
-HMGB1	Candidate
-HNF1A	Known
-HNF1B	Candidate
-HNF4A	Candidate
-HNRNPA2B1	Known
-HNRNPK	Candidate
-HNRNPU	Candidate
-HOOK3	Known
-HORMAD1	Candidate
-HOXA10	Candidate
-HOXA11	Known
-HOXA13	Known
-HOXA7	Candidate
-HOXA9	Known
-HOXC11	Known
-HOXC13	Known
-HOXD11	Known
-HOXD13	Known
-HPD	Candidate
-HRAS	Known
-HRNR	Candidate
-HSF1	Candidate
-HSP90AA1	Known
-HSP90AB1	Known
-HSPA1L	Candidate
-HSPA4	Candidate
-HSPB8	Candidate
-HSPG2	Candidate
-HTR1E	Candidate
-HTR3C	Candidate
-HTRA1	Candidate
-HUWE1	Candidate
-HVCN1	Candidate
-HYDIN	Candidate
-ID3	Known
-IDH1	Known
-IDH2	Known
-IFI27	Candidate
-IFIT3	Candidate
-IFT140	Candidate
-IGF1R	Candidate
-IGF2	Candidate
-IGF2BP2	Known
-IGF2R	Candidate
-IGFN1	Candidate
-IGLL5	Candidate
-IGSF10	Candidate
-IKBKB	Known
-IKZF1	Known
-IKZF2	Candidate
-IKZF3	Candidate
-IL13RA1	Candidate
-IL18RAP	Candidate
-IL1A	Candidate
-IL1B	Candidate
-IL1RL1	Candidate
-IL2	Known
-IL21R	Known
-IL2RG	Candidate
-IL36A	Candidate
-IL4R	Candidate
-IL6ST	Known
-IL7R	Known
-IMP4	Candidate
-IMPG2	Candidate
-ING1	Candidate
-INHBA	Candidate
-INO80	Candidate
-INPP4A	Candidate
-INPPL1	Candidate
-INSR	Candidate
-INTS12	Candidate
-IPO5	Candidate
-IPO7	Candidate
-IQCG	Candidate
-IQGAP2	Candidate
-IRAK4	Candidate
-IRF2	Candidate
-IRF2BP2	Candidate
-IRF4	Known
-IRF5	Candidate
-IRF6	Candidate
-IRF7	Candidate
-IRF8	Candidate
-IRS1	Candidate
-IRS4	Known
-IRX6	Candidate
-ISX	Known
-ITCH	Candidate
-ITGA4	Candidate
-ITGAE	Candidate
-ITGAV	Known
-ITGB7	Candidate
-ITIH1	Candidate
-ITK	Known
-ITLN1	Candidate
-ITPKB	Candidate
-ITPR3	Candidate
-IWS1	Candidate
-JAG1	Candidate
-JAK1	Known
-JAK2	Known
-JAK3	Known
-JAKMIP2	Candidate
-JAZF1	Known
-JUN	Known
-KALRN	Candidate
-KANSL1	Candidate
-KARS	Candidate
-KAT6A	Known
-KAT6B	Known
-KAT7	Known
-KBTBD11	Candidate
-KBTBD4	Candidate
-KCNA4	Candidate
-KCNA6	Candidate
-KCNAB1	Candidate
-KCNB2	Candidate
-KCNJ5	Known
-KCNN3	Candidate
-KCNU1	Candidate
-KCTD8	Candidate
-KDM1A	Candidate
-KDM1B	Candidate
-KDM2A	Candidate
-KDM2B	Candidate
-KDM5A	Known
-KDM5C	Known
-KDM6A	Known
-KDR	Known
-KDSR	Known
-KEAP1	Known
-KEL	Candidate
-KHDRBS2	Candidate
-KHSRP	Candidate
-KIAA1024	Candidate
-KIAA1211	Candidate
-KIAA1549	Known
-KIAA1551	Candidate
-KIF16B	Candidate
-KIF1A	Candidate
-KIF1B	Candidate
-KIF21A	Candidate
-KIF21B	Candidate
-KIF27	Candidate
-KIF2B	Candidate
-KIF5B	Known
-KIT	Known
-KLF2	Candidate
-KLF4	Known
-KLF5	Candidate
-KLF6	Known
-KLHDC4	Candidate
-KLHL5	Candidate
-KLHL6	Candidate
-KLHL8	Candidate
-KLK2	Known
-KMO	Candidate
-KMT2A	Known
-KMT2B	Candidate
-KMT2C	Known
-KMT2D	Known
-KMT2E	Candidate
-KNDC1	Candidate
-KNL1	Known
-KNSTRN	Known
-KPNB1	Candidate
-KRAS	Known
-KREMEN1	Candidate
-KRT13	Candidate
-KRT15	Candidate
-KRT222	Candidate
-KRTAP12-1	Candidate
-KRTAP13-3	Candidate
-KRTAP20-2	Candidate
-KRTAP4-3	Candidate
-KRTAP4-5	Candidate
-KRTAP5-5	Candidate
-KTN1	Known
-LAMA2	Candidate
-LAMA3	Candidate
-LAMA4	Candidate
-LAMC1	Candidate
-LAPTM4B	Candidate
-LARP4B	Known
-LASP1	Known
-LATS1	Candidate
-LATS2	Candidate
-LBP	Candidate
-LCE4A	Candidate
-LCK	Known
-LCP1	Known
-LCTL	Candidate
-LDB1	Candidate
-LDLRAD1	Candidate
-LEF1	Known
-LEMD2	Candidate
-LEMD3	Candidate
-LEPROTL1	Known
-LETM1	Candidate
-LFNG	Candidate
-LGALS1	Candidate
-LHFPL6	Known
-LIFR	Known
-LILRB1	Candidate
-LIMCH1	Candidate
-LIMK1	Candidate
-LLGL1	Candidate
-LMCD1	Candidate
-LMNA	Known
-LMO1	Known
-LMO2	Known
-LMX1A	Candidate
-LOXHD1	Candidate
-LPAR4	Candidate
-LPP	Known
-LRFN5	Candidate
-LRIG1	Candidate
-LRIG2	Candidate
-LRIG3	Known
-LRP1	Candidate
-LRP1B	Known
-LRP2	Candidate
-LRRC17	Candidate
-LRRC37A3	Candidate
-LRRC55	Candidate
-LRRC7	Candidate
-LRRIQ1	Candidate
-LRRIQ3	Candidate
-LRRK1	Candidate
-LRRK2	Candidate
-LRRN3	Candidate
-LRRTM1	Candidate
-LRRTM4	Candidate
-LSM14A	Known
-LTA4H	Candidate
-LTBP2	Candidate
-LTBP4	Candidate
-LTK	Candidate
-LUM	Candidate
-LUZP2	Candidate
-LYL1	Known
-LYN	Candidate
-LYRM9	Candidate
-LZTR1	Known
-MACC1	Candidate
-MACF1	Candidate
-MAF	Known
-MAFA	Candidate
-MAFB	Known
-MAGEA1	Candidate
-MAGEA6	Candidate
-MAGEC1	Candidate
-MAGEC2	Candidate
-MAGEC3	Candidate
-MAGED1	Candidate
-MAGI2	Candidate
-MALRD1	Candidate
-MALT1	Known
-MAML1	Candidate
-MAML2	Known
-MAML3	Candidate
-MAMSTR	Candidate
-MAP2K1	Known
-MAP2K2	Known
-MAP2K3	Candidate
-MAP2K4	Known
-MAP2K7	Candidate
-MAP3K1	Known
-MAP3K12	Candidate
-MAP3K13	Known
-MAP3K21	Candidate
-MAP3K4	Candidate
-MAP3K5	Candidate
-MAP3K9	Candidate
-MAP4K3	Candidate
-MAP7	Candidate
-MAPK1	Known
-MAPK7	Candidate
-MAPK8IP1	Candidate
-MAPKAPK5	Candidate
-MARK2	Candidate
-MARK3	Candidate
-MAS1L	Candidate
-MAST3	Candidate
-MAX	Known
-MB21D2	Known
-MBD1	Candidate
-MCHR1	Candidate
-MCHR2	Candidate
-MCL1	Candidate
-MCMBP	Candidate
-MDC1	Candidate
-MDM2	Known
-MDM4	Known
-MDS2	Known
-MECOM	Known
-MED1	Candidate
-MED12	Known
-MED12L	Candidate
-MED13	Candidate
-MED23	Candidate
-MEF2B	Candidate
-MEF2C	Candidate
-MEF2D	Candidate
-MEN1	Known
-MEP1A	Candidate
-MET	Known
-METTL14	Candidate
-METTL3	Candidate
-MGA	Candidate
-MGAM	Candidate
-MGAT3	Candidate
-MGMT	Known
-MICALCL	Candidate
-MIER3	Candidate
-MITF	Known
-MKI67	Candidate
-MKL1	Known
-MKRN3	Candidate
-MLF1	Known
-MLH1	Known
-MLH3	Candidate
-MLLT1	Known
-MLLT10	Known
-MLLT11	Known
-MLLT3	Known
-MLLT6	Known
-MLXIPL	Candidate
-MMP13	Candidate
-MMS22L	Candidate
-MN1	Known
-MNAT1	Candidate
-MNX1	Known
-MORC4	Candidate
-MOS	Candidate
-MOV10	Candidate
-MPEG1	Candidate
-MPL	Known
-MPO	Candidate
-MRAS	Candidate
-MROH2B	Candidate
-MRPL18	Candidate
-MRPS21	Candidate
-MRPS31	Candidate
-MRVI1	Candidate
-MSH2	Known
-MSH3	Candidate
-MSH5	Candidate
-MSH6	Known
-MSI2	Known
-MSN	Known
-MSR1	Candidate
-MST1	Candidate
-MST1R	Candidate
-MTCP1	Known
-MTHFR	Candidate
-MTMR8	Candidate
-MTOR	Known
-MTUS2	Candidate
-MUC1	Known
-MUC16	Known
-MUC17	Candidate
-MUC2	Candidate
-MUC4	Known
-MUC6	Candidate
-MUTYH	Known
-MXRA5	Candidate
-MYB	Known
-MYBL1	Candidate
-MYBL2	Candidate
-MYC	Known
-MYCBP2	Candidate
-MYCL	Known
-MYCN	Known
-MYD88	Known
-MYH11	Known
-MYH2	Candidate
-MYH4	Candidate
-MYH7	Candidate
-MYH9	Known
-MYL12A	Candidate
-MYO18B	Candidate
-MYO1B	Candidate
-MYO1G	Candidate
-MYO5A	Known
-MYO9A	Candidate
-MYOCD	Candidate
-MYOD1	Known
-MYOM2	Candidate
-MYOM3	Candidate
-MYT1	Candidate
-N4BP1	Candidate
-N4BP2	Known
-NAB2	Known
-NACA	Known
-NADK	Candidate
-NALCN	Candidate
-NAT10	Candidate
-NAV1	Candidate
-NAV3	Candidate
-NBEA	Known
-NBL1	Candidate
-NBN	Known
-NBPF1	Candidate
-NCAM2	Candidate
-NCAPD2	Candidate
-NCAPD3	Candidate
-NCAPG2	Candidate
-NCAPH2	Candidate
-NCF2	Candidate
-NCKIPSD	Known
-NCOA1	Known
-NCOA2	Known
-NCOA3	Candidate
-NCOA4	Known
-NCOR1	Known
-NCOR2	Known
-NCSTN	Candidate
-NDC80	Candidate
-NDRG1	Known
-NDUFB9	Candidate
-NDUFV2	Candidate
-NEB	Candidate
-NEDD4	Candidate
-NEFH	Candidate
-NEK2	Candidate
-NETO2	Candidate
-NEURL4	Candidate
-NEUROG2	Candidate
-NF1	Known
-NF2	Known
-NFAT5	Candidate
-NFATC2	Known
-NFE2L2	Known
-NFE2L3	Candidate
-NFIB	Known
-NFKB2	Known
-NFKBIA	Candidate
-NFKBIE	Known
-NGEF	Candidate
-NID1	Candidate
-NIN	Known
-NIPA2	Candidate
-NIPBL	Candidate
-NKTR	Candidate
-NKX2-1	Known
-NKX3-1	Candidate
-NLN	Candidate
-NLRC5	Candidate
-NLRP1	Candidate
-NLRP3	Candidate
-NLRP5	Candidate
-NMBR	Candidate
-NMRK2	Candidate
-NONO	Known
-NOP58	Candidate
-NOTCH1	Known
-NOTCH2	Known
-NOTCH2NL	Candidate
-NOTCH3	Candidate
-NOTCH4	Candidate
-NOXA1	Candidate
-NPAP1	Candidate
-NPM1	Known
-NPNT	Candidate
-NR1H4	Candidate
-NR3C1	Candidate
-NR3C2	Candidate
-NR4A2	Candidate
-NR4A3	Known
-NRAS	Known
-NRG1	Known
-NRG2	Candidate
-NRG3	Candidate
-NRIP1	Candidate
-NRK	Candidate
-NRXN1	Candidate
-NRXN2	Candidate
-NRXN3	Candidate
-NSD1	Known
-NSD2	Known
-NSD3	Known
-NSMAF	Candidate
-NSMCE2	Candidate
-NT5C2	Known
-NTHL1	Known
-NTN4	Candidate
-NTRK1	Known
-NTRK2	Candidate
-NTRK3	Known
-NUAK1	Candidate
-NUDT11	Candidate
-NUDT14	Candidate
-NUMA1	Known
-NUP133	Candidate
-NUP210L	Candidate
-NUP214	Known
-NUP93	Candidate
-NUP98	Known
-NUTM1	Known
-NUTM2A	Known
-NUTM2B	Known
-NXF1	Candidate
-OBSCN	Candidate
-OCRL	Candidate
-ODAM	Candidate
-ODF3L2	Candidate
-ODF4	Candidate
-OFD1	Candidate
-OLIG2	Known
-OMA1	Candidate
-OMD	Known
-OOSP2	Candidate
-OR10A7	Candidate
-OR10AG1	Candidate
-OR10G7	Candidate
-OR10G9	Candidate
-OR10R2	Candidate
-OR11L1	Candidate
-OR1M1	Candidate
-OR2A2	Candidate
-OR2A42	Candidate
-OR2D2	Candidate
-OR2L13	Candidate
-OR2M4	Candidate
-OR2T33	Candidate
-OR2T35	Candidate
-OR2T4	Candidate
-OR2W3	Candidate
-OR4A16	Candidate
-OR4C13	Candidate
-OR4C15	Candidate
-OR4C46	Candidate
-OR4C6	Candidate
-OR4K1	Candidate
-OR4K14	Candidate
-OR4L1	Candidate
-OR51I2	Candidate
-OR52E8	Candidate
-OR52N1	Candidate
-OR5B17	Candidate
-OR5L1	Candidate
-OR5L2	Candidate
-OR5T1	Candidate
-OR6A2	Candidate
-OR6K3	Candidate
-OR8H2	Candidate
-OR8K1	Candidate
-OR9A2	Candidate
-OSMR	Candidate
-OTOGL	Candidate
-OTOP1	Candidate
-OTUD7A	Candidate
-OVCH1	Candidate
-OXA1L	Candidate
-P2RY8	Known
-P4HTM	Candidate
-PABPC1	Known
-PABPC1L	Candidate
-PACSIN1	Candidate
-PAFAH1B2	Known
-PAG1	Candidate
-PAIP1	Candidate
-PAK3	Candidate
-PAK5	Candidate
-PALB2	Known
-PAN3	Candidate
-PAPD5	Candidate
-PAPLN	Candidate
-PARD3	Candidate
-PARD6B	Candidate
-PARP4	Candidate
-PASD1	Candidate
-PASK	Candidate
-PATJ	Candidate
-PATZ1	Known
-PAX2	Candidate
-PAX3	Known
-PAX5	Known
-PAX7	Known
-PAX8	Known
-PBRM1	Known
-PBX1	Known
-PCBP1	Known
-PCDH11X	Candidate
-PCDH15	Candidate
-PCDH17	Candidate
-PCDH18	Candidate
-PCDH9	Candidate
-PCDHB1	Candidate
-PCDHB6	Candidate
-PCDHB8	Candidate
-PCED1B	Candidate
-PCLO	Candidate
-PCM1	Known
-PCNX4	Candidate
-PCSK5	Candidate
-PCSK6	Candidate
-PDAP1	Candidate
-PDCD1LG2	Known
-PDCD2L	Candidate
-PDCD6	Candidate
-PDE6G	Candidate
-PDE7B	Candidate
-PDGFB	Known
-PDGFC	Candidate
-PDGFRA	Known
-PDGFRB	Known
-PDHB	Candidate
-PDIA4	Candidate
-PDS5A	Candidate
-PDS5B	Candidate
-PDSS2	Candidate
-PDXDC1	Candidate
-PDYN	Candidate
-PDZD2	Candidate
-PDZRN3	Candidate
-PEAR1	Candidate
-PEG3	Candidate
-PER1	Known
-PERM1	Candidate
-PFAS	Candidate
-PFKP	Candidate
-PGAP2	Candidate
-PGR	Candidate
-PHC2	Candidate
-PHF3	Candidate
-PHF6	Known
-PHIP	Candidate
-PHLDA1	Candidate
-PHOX2B	Known
-PI4KA	Candidate
-PICALM	Known
-PIEZO2	Candidate
-PIGT	Candidate
-PIK3AP1	Candidate
-PIK3C2A	Candidate
-PIK3C2B	Candidate
-PIK3C2G	Candidate
-PIK3C3	Candidate
-PIK3CA	Known
-PIK3CB	Known
-PIK3CD	Candidate
-PIK3CG	Candidate
-PIK3IP1	Candidate
-PIK3R1	Known
-PIK3R2	Candidate
-PIK3R4	Candidate
-PIK3R5	Candidate
-PIK3R6	Candidate
-PIM1	Known
-PITPNM2	Candidate
-PKD1L2	Candidate
-PKHD1	Candidate
-PKHD1L1	Candidate
-PKP4	Candidate
-PLA2R1	Candidate
-PLAG1	Known
-PLB1	Candidate
-PLCB4	Candidate
-PLCD1	Candidate
-PLCE1	Candidate
-PLCG1	Known
-PLCG2	Candidate
-PLCH2	Candidate
-PLEC	Candidate
-PLEKHA8	Candidate
-PLSCR4	Candidate
-PLXNA2	Candidate
-PLXNA3	Candidate
-PLXNB2	Candidate
-PLXND1	Candidate
-PML	Known
-PMS1	Known
-PMS2	Known
-PNKD	Candidate
-PNLIPRP3	Candidate
-PNN	Candidate
-PNPLA7	Candidate
-PNRC1	Candidate
-PODNL1	Candidate
-POF1B	Candidate
-POLD1	Known
-POLE	Known
-POLG	Known
-POLQ	Known
-POLRMT	Candidate
-PORCN	Candidate
-POT1	Known
-POTEC	Candidate
-POTED	Candidate
-POU2AF1	Known
-POU2F2	Candidate
-POU5F1	Known
-PPARD	Candidate
-PPARG	Known
-PPFIBP1	Known
-PPIAL4G	Candidate
-PPM1D	Known
-PPM1J	Candidate
-PPM1L	Candidate
-PPP1R15A	Candidate
-PPP1R3A	Candidate
-PPP1R9A	Candidate
-PPP2R1A	Known
-PPP2R5A	Candidate
-PPP3CA	Candidate
-PPP6C	Known
-PPP6R2	Candidate
-PRB2	Candidate
-PRB4	Candidate
-PRCC	Known
-PRDM1	Known
-PRDM16	Known
-PRDM2	Known
-PRDM9	Candidate
-PREX2	Known
-PRF1	Known
-PRG4	Candidate
-PRKAB2	Candidate
-PRKACA	Known
-PRKAR1A	Known
-PRKCB	Known
-PRKCG	Candidate
-PRKCI	Candidate
-PRKCQ	Candidate
-PRKCZ	Candidate
-PRKD1	Candidate
-PRKX	Candidate
-PRLR	Candidate
-PROKR2	Candidate
-PROM1	Candidate
-PROSER1	Candidate
-PRPF40B	Known
-PRRX1	Known
-PRSS1	Candidate
-PRUNE2	Candidate
-PRX	Candidate
-PSIP1	Known
-PTCH1	Known
-PTCHD4	Candidate
-PTEN	Known
-PTGFR	Candidate
-PTGFRN	Candidate
-PTK2	Candidate
-PTK2B	Candidate
-PTK6	Known
-PTMA	Candidate
-PTN	Candidate
-PTPDC1	Candidate
-PTPN1	Candidate
-PTPN11	Known
-PTPN12	Candidate
-PTPN13	Known
-PTPN14	Candidate
-PTPN2	Candidate
-PTPN22	Candidate
-PTPN6	Known
-PTPRB	Known
-PTPRC	Known
-PTPRD	Known
-PTPRK	Known
-PTPRO	Candidate
-PTPRT	Known
-PTPRU	Candidate
-PVRIG	Candidate
-PWWP2A	Known
-PXDN	Candidate
-PXMP4	Candidate
-QKI	Known
-RAB40A	Candidate
-RAB42	Candidate
-RABEP1	Known
-RAC1	Known
-RAD17	Known
-RAD21	Known
-RAD51B	Known
-RADIL	Candidate
-RAF1	Known
-RAG1	Candidate
-RAG2	Candidate
-RALGDS	Known
-RANBP2	Known
-RANBP6	Candidate
-RANBP9	Candidate
-RAP1GDS1	Known
-RAPGEF1	Candidate
-RAPGEF5	Candidate
-RARA	Known
-RASA1	Candidate
-RASAL1	Candidate
-RASGEF1A	Candidate
-RASGEF1C	Candidate
-RASGRF2	Candidate
-RASGRP2	Candidate
-RASSF6	Candidate
-RASSF8	Candidate
-RB1	Known
-RBBP6	Candidate
-RBM10	Known
-RBM12	Candidate
-RBM15	Known
-RBM27	Candidate
-RBM39	Candidate
-RBMX	Candidate
-RBMXL3	Candidate
-RBPJ	Candidate
-RCAN2	Candidate
-RECQL4	Known
-REL	Known
-RELA	Candidate
-RELB	Candidate
-RELN	Candidate
-RET	Known
-REV3L	Candidate
-RFC1	Candidate
-RFLNA	Candidate
-RFTN1	Candidate
-RFWD3	Known
-RFX6	Candidate
-RGL1	Candidate
-RGPD3	Known
-RGS12	Candidate
-RGS7	Known
-RHBG	Candidate
-RHEB	Candidate
-RHOA	Known
-RHOB	Candidate
-RHOH	Known
-RHPN2	Candidate
-RICTOR	Candidate
-RIMBP2	Candidate
-RIMS1	Candidate
-RIMS2	Candidate
-RIOK2	Candidate
-RIPK1	Candidate
-RIT1	Candidate
-RIT2	Candidate
-RMI2	Known
-RNF103	Candidate
-RNF111	Candidate
-RNF168	Candidate
-RNF20	Candidate
-RNF207	Candidate
-RNF213	Known
-RNF43	Known
-ROBO2	Known
-ROS1	Known
-RP1L1	Candidate
-RPGR	Candidate
-RPL10	Known
-RPL22	Known
-RPL5	Known
-RPN1	Known
-RPS13	Candidate
-RPS15	Candidate
-RPS2	Candidate
-RPS27	Candidate
-RPS6KA3	Candidate
-RPTOR	Candidate
-RRAS	Candidate
-RRAS2	Candidate
-RREB1	Candidate
-RSBN1L	Candidate
-RSPH14	Candidate
-RSPO2	Known
-RSPO3	Known
-RTL9	Candidate
-RTTN	Candidate
-RUFY1	Candidate
-RUNX1	Known
-RUNX1T1	Known
-RXFP3	Candidate
-RXRA	Candidate
-RYR1	Candidate
-RYR2	Candidate
-S100A7	Known
-S1PR1	Candidate
-S1PR2	Candidate
-SACS	Candidate
-SAGE1	Candidate
-SALL1	Candidate
-SALL3	Candidate
-SALL4	Known
-SAMD9L	Candidate
-SAMHD1	Candidate
-SAMM50	Candidate
-SATB2	Candidate
-SAV1	Candidate
-SBDS	Known
-SBSN	Candidate
-SCAF4	Candidate
-SCAPER	Candidate
-SCN10A	Candidate
-SCN11A	Candidate
-SCN5A	Candidate
-SCN9A	Candidate
-SCUBE3	Candidate
-SDC4	Known
-SDHA	Known
-SDHAF2	Known
-SDHB	Known
-SDHC	Known
-SDHD	Known
-SDK1	Candidate
-SDK2	Candidate
-SELP	Candidate
-SEMA3C	Candidate
-SEMA3E	Candidate
-SEMA5A	Candidate
-SEMA5B	Candidate
-SEMG1	Candidate
-SERHL2	Candidate
-SERPINA1	Candidate
-SERPINA12	Candidate
-SERPINB13	Candidate
-SERPING1	Candidate
-SET	Known
-SETBP1	Known
-SETD1B	Known
-SETD2	Known
-SETDB1	Candidate
-SF1	Candidate
-SF3B1	Known
-SFPQ	Known
-SFRP4	Known
-SFXN4	Candidate
-SGK1	Known
-SH2B3	Known
-SH3GL1	Known
-SHANK1	Candidate
-SHANK2	Candidate
-SHKBP1	Candidate
-SHPRH	Candidate
-SHQ1	Candidate
-SHROOM3	Candidate
-SHTN1	Known
-SI	Candidate
-SIGLEC8	Candidate
-SIN3A	Candidate
-SIN3B	Candidate
-SIRPA	Known
-SIRPB1	Candidate
-SIRPB2	Candidate
-SIRT4	Candidate
-SIX1	Known
-SIX2	Known
-SKI	Known
-SKP2	Candidate
-SLC12A6	Candidate
-SLC15A1	Candidate
-SLC15A2	Candidate
-SLC16A4	Candidate
-SLC17A5	Candidate
-SLC1A3	Candidate
-SLC1A6	Candidate
-SLC26A3	Candidate
-SLC29A2	Candidate
-SLC2A13	Candidate
-SLC34A2	Known
-SLC38A3	Candidate
-SLC38A8	Candidate
-SLC39A12	Candidate
-SLC44A3	Candidate
-SLC45A3	Known
-SLC4A10	Candidate
-SLC4A5	Candidate
-SLC5A3	Candidate
-SLC6A11	Candidate
-SLC6A15	Candidate
-SLC6A2	Candidate
-SLC6A3	Candidate
-SLC7A13	Candidate
-SLC7A6OS	Candidate
-SLC9A3R1	Candidate
-SLC9C2	Candidate
-SLCO1B1	Candidate
-SLIT2	Candidate
-SLITRK3	Candidate
-SLITRK5	Candidate
-SLITRK6	Candidate
-SLURP1	Candidate
-SMAD2	Known
-SMAD3	Known
-SMAD4	Known
-SMARCA1	Candidate
-SMARCA4	Known
-SMARCB1	Known
-SMARCD1	Known
-SMARCE1	Known
-SMC1A	Known
-SMC1B	Candidate
-SMC2	Candidate
-SMC3	Candidate
-SMC4	Candidate
-SMG1	Candidate
-SMG5	Candidate
-SMG6	Candidate
-SMG7	Candidate
-SMG8	Candidate
-SMO	Known
-SMU1	Candidate
-SMURF2	Candidate
-SND1	Known
-SNED1	Candidate
-SNRK	Candidate
-SNRPA	Candidate
-SNX19	Candidate
-SNX25	Candidate
-SNX29	Known
-SNX31	Candidate
-SNX7	Candidate
-SOAT1	Candidate
-SOCS1	Known
-SON	Candidate
-SORCS1	Candidate
-SORCS2	Candidate
-SOS1	Candidate
-SOX17	Candidate
-SOX2	Known
-SOX21	Known
-SOX5	Candidate
-SOX9	Known
-SPAG17	Candidate
-SPANXN2	Candidate
-SPART	Candidate
-SPATA18	Candidate
-SPECC1	Known
-SPEN	Known
-SPHK1	Candidate
-SPHKAP	Candidate
-SPN	Candidate
-SPOP	Known
-SPRR2B	Candidate
-SPRY3	Candidate
-SPTA1	Candidate
-SPTAN1	Candidate
-SPTB	Candidate
-SPTBN2	Candidate
-SPTBN4	Candidate
-SPTBN5	Candidate
-SRC	Known
-SRCAP	Candidate
-SRGAP3	Known
-SRPX	Candidate
-SRRT	Candidate
-SRSF1	Candidate
-SRSF2	Known
-SRSF3	Known
-SS18	Known
-SS18L1	Known
-SSB	Candidate
-SSH1	Candidate
-SSH3	Candidate
-SSX1	Known
-SSX2	Known
-SSX4	Known
-ST3GAL6	Candidate
-ST6GAL2	Candidate
-ST6GALNAC3	Candidate
-STAG1	Known
-STAG2	Known
-STAT3	Known
-STAT4	Candidate
-STAT5B	Known
-STAT6	Known
-STC1	Candidate
-STIL	Known
-STIM1	Candidate
-STK11	Known
-STK11IP	Candidate
-STK19	Candidate
-STK26	Candidate
-STK31	Candidate
-STRADA	Candidate
-STRN	Known
-STX2	Candidate
-STYK1	Candidate
-SUFU	Known
-SULT1B1	Candidate
-SUZ12	Known
-SWAP70	Candidate
-SYK	Known
-SYN2	Candidate
-SYNCRIP	Candidate
-SYNE1	Candidate
-SYNE2	Candidate
-SYNE3	Candidate
-SYNGR2	Candidate
-SYT10	Candidate
-SYT4	Candidate
-TAB3	Candidate
-TACC1	Candidate
-TAF1	Candidate
-TAF11	Candidate
-TAF15	Known
-TAF1L	Candidate
-TAL1	Known
-TAL2	Known
-TAP1	Candidate
-TAS2R60	Candidate
-TBC1D12	Candidate
-TBC1D29	Candidate
-TBC1D32	Candidate
-TBC1D3B	Candidate
-TBK1	Candidate
-TBL1XR1	Known
-TBP	Candidate
-TBR1	Candidate
-TBX18	Candidate
-TBX22	Candidate
-TBX3	Known
-TCEA1	Known
-TCERG1	Candidate
-TCF12	Known
-TCF3	Known
-TCF7	Candidate
-TCF7L2	Known
-TCHH	Candidate
-TCL1A	Known
-TCP11	Candidate
-TCP11L2	Candidate
-TDG	Candidate
-TDRD1	Candidate
-TDRD10	Candidate
-TEC	Known
-TENM2	Candidate
-TEP1	Candidate
-TERT	Known
-TET1	Known
-TET2	Known
-TET3	Candidate
-TEX14	Candidate
-TEX15	Candidate
-TFAP2D	Candidate
-TFAP4	Candidate
-TFDP1	Candidate
-TFE3	Known
-TFEB	Known
-TFG	Known
-TFPT	Known
-TFRC	Known
-TG	Candidate
-TGFA	Candidate
-TGFBR1	Candidate
-TGFBR2	Known
-TGFBR3	Candidate
-TGIF1	Candidate
-TGM1	Candidate
-THAP12	Candidate
-THBS1	Candidate
-THBS2	Candidate
-THRAP3	Known
-THSD7A	Candidate
-THSD7B	Candidate
-TIMM17A	Candidate
-TKTL2	Candidate
-TLE1	Candidate
-TLE4	Candidate
-TLL1	Candidate
-TLL2	Candidate
-TLR2	Candidate
-TLR4	Candidate
-TLR5	Candidate
-TLR6	Candidate
-TLR7	Candidate
-TLR9	Candidate
-TLX1	Known
-TLX3	Known
-TM4SF18	Candidate
-TM9SF1	Candidate
-TMCO4	Candidate
-TMEM127	Known
-TMEM132B	Candidate
-TMEM132D	Candidate
-TMEM147	Candidate
-TMEM199	Candidate
-TMEM201	Candidate
-TMEM216	Candidate
-TMEM220	Candidate
-TMEM243	Candidate
-TMEM30A	Candidate
-TMEM40	Candidate
-TMEM99	Candidate
-TMPRSS11A	Candidate
-TMPRSS11D	Candidate
-TMPRSS13	Candidate
-TMPRSS2	Known
-TMSB4X	Candidate
-TMTC2	Candidate
-TMTC3	Candidate
-TNC	Known
-TNF	Candidate
-TNFAIP3	Known
-TNFAIP6	Candidate
-TNFRSF10A	Candidate
-TNFRSF14	Known
-TNFRSF17	Known
-TNFRSF1B	Candidate
-TNFSF10	Candidate
-TNFSF8	Candidate
-TNN	Candidate
-TNR	Candidate
-TNRC6A	Candidate
-TOP1	Known
-TOX	Candidate
-TP53	Known
-TP53BP1	Candidate
-TP53BP2	Candidate
-TP53INP1	Candidate
-TP63	Known
-TP73	Candidate
-TPM3	Known
-TPM4	Known
-TPO	Candidate
-TPR	Known
-TPTE2	Candidate
-TPX2	Candidate
-TRAF2	Candidate
-TRAF3	Candidate
-TRAF5	Candidate
-TRAF6	Candidate
-TRAF7	Known
-TRAK1	Candidate
-TRERF1	Candidate
-TRHDE	Candidate
-TRIM23	Candidate
-TRIM24	Known
-TRIM27	Known
-TRIM33	Known
-TRIM37	Candidate
-TRIM48	Candidate
-TRIM51	Candidate
-TRIM58	Candidate
-TRIO	Candidate
-TRIOBP	Candidate
-TRIP11	Known
-TRIP12	Candidate
-TRO	Candidate
-TROVE2	Candidate
-TRPA1	Candidate
-TRPM1	Candidate
-TRPM2	Candidate
-TRPM3	Candidate
-TRPS1	Candidate
-TRPV5	Candidate
-TRPV6	Candidate
-TRRAP	Known
-TSC1	Known
-TSC2	Known
-TSC22D1	Candidate
-TSHR	Known
-TSHZ2	Candidate
-TSHZ3	Candidate
-TSPEAR	Candidate
-TSPYL2	Candidate
-TTK	Candidate
-TTLL5	Candidate
-TTLL9	Candidate
-TTN	Candidate
-TUBA3C	Candidate
-TUBGCP6	Candidate
-TWNK	Candidate
-TXNDC8	Candidate
-TXNIP	Candidate
-TYRP1	Candidate
-TYSND1	Candidate
-U2AF1	Known
-U2AF2	Candidate
-UACA	Candidate
-UBA2	Candidate
-UBA6	Candidate
-UBB	Candidate
-UBE2A	Candidate
-UBE2D1	Candidate
-UBR1	Candidate
-UBR3	Candidate
-UBR5	Known
-UCHL5	Candidate
-UGT2A3	Candidate
-UGT2B10	Candidate
-ULK2	Candidate
-UNC13C	Candidate
-UNC5C	Candidate
-UNC5D	Candidate
-UNC80	Candidate
-UNCX	Candidate
-URB2	Candidate
-USH2A	Candidate
-USP10	Candidate
-USP13	Candidate
-USP16	Candidate
-USP25	Candidate
-USP28	Candidate
-USP29	Candidate
-USP31	Candidate
-USP44	Known
-USP5	Candidate
-USP6	Known
-USP7	Candidate
-USP8	Known
-USP9X	Candidate
-UTP20	Candidate
-VANGL1	Candidate
-VARS2	Candidate
-VAV1	Known
-VCAN	Candidate
-VCX3B	Candidate
-VEZF1	Candidate
-VHL	Known
-VILL	Candidate
-VMA21	Candidate
-VN1R4	Candidate
-VPS13B	Candidate
-VTI1A	Known
-VWA7	Candidate
-VWF	Candidate
-WAC	Candidate
-WAPL	Candidate
-WAS	Known
-WASF3	Candidate
-WDCP	Known
-WDFY3	Candidate
-WDR12	Candidate
-WDR24	Candidate
-WDR45	Candidate
-WDR64	Candidate
-WDR75	Candidate
-WDR86	Candidate
-WDTC1	Candidate
-WIF1	Known
-WIPF2	Candidate
-WNK1	Candidate
-WNK2	Known
-WNT2	Candidate
-WNT5B	Candidate
-WRN	Known
-WT1	Known
-WWP1	Candidate
-WWTR1	Known
-XBP1	Candidate
-XIRP2	Candidate
-XPA	Known
-XPC	Known
-XPNPEP2	Candidate
-XPO1	Known
-XPO4	Candidate
-XRN1	Candidate
-YEATS4	Candidate
-YTHDF2	Candidate
-YWHAE	Known
-ZAN	Candidate
-ZBTB16	Known
-ZBTB20	Candidate
-ZBTB5	Candidate
-ZBTB7A	Candidate
-ZBTB7B	Candidate
-ZC3H12A	Candidate
-ZCCHC12	Candidate
-ZCCHC8	Known
-ZDBF2	Candidate
-ZDHHC4	Candidate
-ZEB1	Known
-ZEB2	Candidate
-ZFHX3	Known
-ZFHX4	Candidate
-ZFP36L1	Candidate
-ZFP36L2	Candidate
-ZFP91	Candidate
-ZFR2	Candidate
-ZFX	Candidate
-ZG16	Candidate
-ZHX2	Candidate
-ZIC1	Candidate
-ZIC3	Candidate
-ZIC4	Candidate
-ZMIZ1	Candidate
-ZMYM2	Known
-ZMYM3	Known
-ZMYND10	Candidate
-ZNF133	Candidate
-ZNF180	Candidate
-ZNF208	Candidate
-ZNF217	Candidate
-ZNF226	Candidate
-ZNF227	Candidate
-ZNF28	Candidate
-ZNF292	Candidate
-ZNF331	Known
-ZNF362	Candidate
-ZNF384	Known
-ZNF429	Known
-ZNF462	Candidate
-ZNF469	Candidate
-ZNF471	Candidate
-ZNF479	Known
-ZNF483	Candidate
-ZNF497	Candidate
-ZNF521	Known
-ZNF536	Candidate
-ZNF572	Candidate
-ZNF595	Candidate
-ZNF608	Candidate
-ZNF620	Candidate
-ZNF638	Candidate
-ZNF658	Candidate
-ZNF668	Candidate
-ZNF677	Candidate
-ZNF687	Candidate
-ZNF750	Candidate
-ZNF765	Candidate
-ZNF770	Candidate
-ZNF804A	Candidate
-ZNF804B	Candidate
-ZNF823	Candidate
-ZNF830	Candidate
-ZNF831	Candidate
-ZNF844	Candidate
-ZNF99	Candidate
-ZNRF3	Known
-ZRANB3	Candidate
-ZRSR2	Known
-ZSWIM3	Candidate
-ZWILCH	Candidate
-ZZEF1	Candidate
+Gene	NCG6_status	Entrez_ID	Original_symbol
+A1CF	Known	29974	A1CF
+AADACL4	Candidate	343066	AADACL4
+ABCA10	Candidate	10349	ABCA10
+ABCA13	Candidate	154664	ABCA13
+ABCA7	Candidate	10347	ABCA7
+ABCB1	Candidate	5243	ABCB1
+ABCB5	Candidate	340273	ABCB5
+ABCC5	Candidate	10057	ABCC5
+ABCC9	Candidate	10060	ABCC9
+ABCD1	Candidate	215	ABCD1
+ABCF2	Candidate	10061	ABCF2
+ABCG8	Candidate	64241	ABCG8
+ABI1	Known	10006	ABI1
+ABI3	Candidate	51225	ABI3
+ABL1	Known	25	ABL1
+ABL2	Known	27	ABL2
+ABLIM2	Candidate	84448	ABLIM2
+ACAN	Candidate	176	ACAN
+ACD	Candidate	65057	ACD
+ACE	Candidate	1636	ACE
+ACKR3	Known	57007	ACKR3
+ACO1	Candidate	48	ACO1
+ACOXL	Candidate	55289	ACOXL
+ACSL3	Known	2181	ACSL3
+ACSL6	Known	23305	ACSL6
+ACSM1	Candidate	116285	ACSM1
+ACSM2A	Candidate	123876	ACSM2A
+ACTB	Candidate	60	ACTB
+ACTG1	Candidate	71	ACTG1
+ACTL6B	Candidate	51412	ACTL6B
+ACTL7B	Candidate	10880	ACTL7B
+ACVR1	Known	90	ACVR1
+ACVR1B	Known	91	ACVR1B
+ACVR2A	Known	92	ACVR2A
+ACVR2B	Candidate	93	ACVR2B
+ADAM10	Candidate	102	ADAM10
+ADAM2	Candidate	2515	ADAM2
+ADAM22	Candidate	53616	ADAM22
+ADAM29	Candidate	11086	ADAM29
+ADAM7	Candidate	8756	ADAM7
+ADAMTS12	Candidate	81792	ADAMTS12
+ADAMTS17	Candidate	170691	ADAMTS17
+ADAMTS18	Candidate	170692	ADAMTS18
+ADAMTS20	Candidate	80070	ADAMTS20
+ADAMTS3	Candidate	9508	ADAMTS3
+ADAMTS6	Candidate	11174	ADAMTS6
+ADAMTS9	Candidate	56999	ADAMTS9
+ADAMTSL3	Candidate	57188	ADAMTSL3
+ADCK1	Candidate	57143	ADCK1
+ADCY1	Candidate	107	ADCY1
+ADCY8	Candidate	114	ADCY8
+ADD2	Candidate	119	ADD2
+ADD3	Candidate	120	ADD3
+ADGRA1	Candidate	84435	ADGRA1
+ADGRB3	Candidate	577	ADGRB3
+ADGRD1	Candidate	283383	ADGRD1
+ADGRG4	Candidate	139378	ADGRG4
+ADGRL1	Candidate	22859	ADGRL1
+ADGRL2	Candidate	23266	ADGRL2
+ADGRL3	Candidate	23284	ADGRL3
+ADGRV1	Candidate	84059	ADGRV1
+ADH1B	Candidate	125	ADH1B
+ADNP	Candidate	23394	ADNP
+ADRA1A	Candidate	148	ADRA1A
+AFDN	Known	4301	AFDN
+AFF1	Known	4299	AFF1
+AFF2	Candidate	2334	AFF2
+AFF3	Known	3899	AFF3
+AFF4	Known	27125	AFF4
+AFM	Candidate	173	AFM
+AFMID	Candidate	125061	AFMID
+AGBL2	Candidate	79841	AGBL2
+AGO4	Candidate	192670	AGO4
+AGTR2	Candidate	186	AGTR2
+AHCTF1	Candidate	25909	AHCTF1
+AHI1	Candidate	54806	AHI1
+AHNAK	Candidate	79026	AHNAK
+AHNAK2	Candidate	113146	AHNAK2
+AJAP1	Candidate	55966	AJAP1
+AJUBA	Candidate	84962	AJUBA
+AKAP11	Candidate	11215	AKAP11
+AKAP13	Candidate	11214	AKAP13
+AKAP6	Candidate	9472	AKAP6
+AKAP8	Candidate	10270	AKAP8
+AKAP9	Known	10142	AKAP9
+AKR1B10	Candidate	57016	AKR1B10
+AKT1	Known	207	AKT1
+AKT2	Known	208	AKT2
+AKT3	Known	10000	AKT3
+ALB	Candidate	213	ALB
+ALDH2	Known	217	ALDH2
+ALK	Known	238	ALK
+ALKBH6	Candidate	84964	ALKBH6
+ALLC	Candidate	55821	ALLC
+ALMS1	Candidate	7840	ALMS1
+ALOX12	Candidate	239	ALOX12
+ALPK2	Candidate	115701	ALPK2
+ALS2CL	Candidate	259173	ALS2CL
+AMER1	Known	139285	AMER1
+AMOTL1	Candidate	154810	AMOTL1
+AMPH	Candidate	273	AMPH
+AMY2B	Candidate	280	AMY2B
+ANGPT1	Candidate	284	ANGPT1
+ANK1	Known	286	ANK1
+ANK2	Candidate	287	ANK2
+ANK3	Candidate	288	ANK3
+ANKLE2	Candidate	23141	ANKLE2
+ANKRD12	Candidate	23253	ANKRD12
+ANKRD17	Candidate	26057	ANKRD17
+ANKRD24	Candidate	170961	ANKRD24
+ANKRD26	Candidate	22852	ANKRD26
+ANKRD36	Candidate	375248	ANKRD36
+ANO4	Candidate	121601	ANO4
+ANPEP	Candidate	290	ANPEP
+AOX1	Candidate	316	AOX1
+APC	Known	324	APC
+APLNR	Candidate	187	APLNR
+APOB	Candidate	338	APOB
+APOBEC2	Candidate	10930	APOBEC2
+APOBEC3B	Known	9582	APOBEC3B
+APOL2	Candidate	23780	APOL2
+AQP12A	Candidate	375318	AQP12A
+AR	Known	367	AR
+ARAF	Known	369	ARAF
+AREG	Candidate	374	AREG
+ARHGAP26	Known	23092	ARHGAP26
+ARHGAP28	Candidate	79822	ARHGAP28
+ARHGAP32	Candidate	9743	ARHGAP32
+ARHGAP35	Candidate	2909	ARHGAP35
+ARHGAP4	Candidate	393	ARHGAP4
+ARHGAP5	Known	394	ARHGAP5
+ARHGEF10	Known	9639	ARHGEF10
+ARHGEF10L	Known	55160	ARHGEF10L
+ARHGEF12	Known	23365	ARHGEF12
+ARID1A	Known	8289	ARID1A
+ARID1B	Known	57492	ARID1B
+ARID2	Known	196528	ARID2
+ARID3B	Candidate	10620	ARID3B
+ARID5B	Candidate	84159	ARID5B
+ARIH1	Candidate	25820	ARIH1
+ARIH2OS	Candidate	646450	ARIH2OS
+ARMH3	Candidate	79591	ARMH3
+ARNT	Known	405	ARNT
+ARNT2	Candidate	9915	ARNT2
+ARPC1B	Candidate	10095	ARPC1B
+ARRDC5	Candidate	645432	ARRDC5
+ARSD	Candidate	414	ARSD
+ASB15	Candidate	142685	ASB15
+ASH1L	Candidate	55870	ASH1L
+ASL	Candidate	435	ASL
+ASPM	Candidate	259266	ASPM
+ASPSCR1	Known	79058	ASPSCR1
+ASTN1	Candidate	460	ASTN1
+ASTN2	Candidate	23245	ASTN2
+ASXL1	Known	171023	ASXL1
+ASXL2	Known	55252	ASXL2
+ASXL3	Candidate	80816	ASXL3
+ATAD2	Candidate	29028	ATAD2
+ATF1	Known	466	ATF1
+ATF7IP	Candidate	55729	ATF7IP
+ATG13	Candidate	9776	ATG13
+ATG2A	Candidate	23130	ATG2A
+ATG7	Candidate	10533	ATG7
+ATIC	Known	471	ATIC
+ATM	Known	472	ATM
+ATP10A	Candidate	57194	ATP10A
+ATP10B	Candidate	23120	ATP10B
+ATP10D	Candidate	57205	ATP10D
+ATP1A1	Known	476	ATP1A1
+ATP2A2	Candidate	488	ATP2A2
+ATP2B3	Known	492	ATP2B3
+ATP2C2	Candidate	9914	ATP2C2
+ATP4A	Candidate	495	ATP4A
+ATP5F1B	Candidate	506	ATP5F1B
+ATP6V1B2	Candidate	526	ATP6V1B2
+ATP8B2	Candidate	57198	ATP8B2
+ATR	Known	545	ATR
+ATRX	Known	546	ATRX
+ATXN1	Candidate	6310	ATXN1
+ATXN3	Candidate	4287	ATXN3
+ATXN3L	Candidate	92552	ATXN3L
+AURKA	Candidate	6790	AURKA
+AXIN1	Known	8312	AXIN1
+AXIN2	Known	8313	AXIN2
+AZGP1	Candidate	563	AZGP1
+AZIN1	Candidate	51582	AZIN1
+B2M	Known	567	B2M
+B4GALT3	Candidate	8703	B4GALT3
+BABAM1	Candidate	29086	BABAM1
+BABAM2	Candidate	9577	BABAM2
+BANF2	Candidate	140836	BANF2
+BAP1	Known	8314	BAP1
+BARD1	Known	580	BARD1
+BAX	Known	581	BAX
+BAZ1A	Known	11177	BAZ1A
+BAZ2A	Candidate	11176	BAZ2A
+BAZ2B	Candidate	29994	BAZ2B
+BCL10	Known	8915	BCL10
+BCL11A	Known	53335	BCL11A
+BCL11B	Known	64919	BCL11B
+BCL2	Known	596	BCL2
+BCL2L10	Candidate	10017	BCL2L10
+BCL2L11	Candidate	10018	BCL2L11
+BCL2L12	Known	83596	BCL2L12
+BCL3	Known	602	BCL3
+BCL6	Known	604	BCL6
+BCL7A	Known	605	BCL7A
+BCL9	Known	607	BCL9
+BCL9L	Known	283149	BCL9L
+BCLAF1	Known	9774	BCLAF1
+BCOR	Known	54880	BCOR
+BCORL1	Known	63035	BCORL1
+BCR	Known	613	BCR
+BHMT2	Candidate	23743	BHMT2
+BICRA	Candidate	29998	BICRA
+BIRC3	Known	330	BIRC3
+BIRC6	Known	57448	BIRC6
+BLM	Known	641	BLM
+BMP5	Known	653	BMP5
+BMPR1A	Known	657	BMPR1A
+BNC2	Candidate	54796	BNC2
+BOC	Candidate	91653	BOC
+BOK	Candidate	666	BOK
+BPIFB1	Candidate	92747	BPIFB1
+BPTF	Candidate	2186	BPTF
+BRAF	Known	673	BRAF
+BRCA1	Known	672	BRCA1
+BRCA2	Known	675	BRCA2
+BRCC3	Candidate	79184	BRCC3
+BRD3	Known	8019	BRD3
+BRD4	Known	23476	BRD4
+BRD7	Candidate	29117	BRD7
+BRD8	Candidate	10902	BRD8
+BRINP3	Candidate	339479	BRINP3
+BRIP1	Known	83990	BRIP1
+BRPF1	Candidate	7862	BRPF1
+BRPF3	Candidate	27154	BRPF3
+BRSK1	Candidate	84446	BRSK1
+BTG1	Known	694	BTG1
+BTG2	Candidate	7832	BTG2
+BTK	Known	695	BTK
+BTLA	Candidate	151888	BTLA
+BTN3A2	Candidate	11118	BTN3A2
+BTNL3	Candidate	10917	BTNL3
+BUB1B	Known	701	BUB1B
+C10orf113	Candidate	387638	C10orf113
+C15orf48	Candidate	84419	C15orf48
+C15orf65	Known	145788	C15orf65
+C1QL2	Candidate	165257	C1QL2
+C1orf127	Candidate	148345	C1orf127
+C2CD3	Candidate	26005	C2CD3
+C2CD4C	Candidate	126567	C2CD4C
+C2CD6	Candidate	151254	C2CD6
+C3	Candidate	718	C3
+C3orf70	Candidate	285382	C3orf70
+C6orf118	Candidate	168090	C6orf118
+C6orf136	Candidate	221545	C6orf136
+C6orf48	Candidate	50854	C6orf48
+C7orf31	Candidate	136895	C7orf31
+C8orf46	Candidate	254778	C8orf46
+CABIN1	Candidate	23523	CABIN1
+CABLES1	Candidate	91768	CABLES1
+CACHD1	Candidate	57685	CACHD1
+CACNA1A	Candidate	773	CACNA1A
+CACNA1C	Candidate	775	CACNA1C
+CACNA1D	Known	776	CACNA1D
+CACNA1E	Candidate	777	CACNA1E
+CACNA1H	Candidate	8912	CACNA1H
+CACNA2D1	Candidate	781	CACNA2D1
+CALCR	Candidate	799	CALCR
+CALD1	Candidate	800	CALD1
+CALR	Known	811	CALR
+CAMKK2	Candidate	10645	CAMKK2
+CAMTA1	Known	23261	CAMTA1
+CANT1	Known	124583	CANT1
+CAP2	Candidate	10486	CAP2
+CARD10	Candidate	29775	CARD10
+CARD11	Known	84433	CARD11
+CARD6	Candidate	84674	CARD6
+CARF	Candidate	79800	CARF
+CARNS1	Candidate	57571	CARNS1
+CARS	Known	833	CARS
+CASP3	Known	836	CASP3
+CASP8	Known	841	CASP8
+CASP9	Known	842	CASP9
+CASZ1	Candidate	54897	CASZ1
+CBARP	Candidate	255057	CBARP
+CBFA2T3	Known	863	CBFA2T3
+CBFB	Known	865	CBFB
+CBL	Known	867	CBL
+CBLB	Known	868	CBLB
+CBLC	Known	23624	CBLC
+CBWD3	Candidate	445571	CBWD3
+CC2D1A	Candidate	54862	CC2D1A
+CCDC102A	Candidate	92922	CCDC102A
+CCDC102B	Candidate	79839	CCDC102B
+CCDC120	Candidate	90060	CCDC120
+CCDC129	Candidate	223075	CCDC129
+CCDC168	Candidate	643677	CCDC168
+CCDC178	Candidate	374864	CCDC178
+CCDC28A	Candidate	25901	CCDC28A
+CCDC6	Known	8030	CCDC6
+CCDC61	Candidate	729440	CCDC61
+CCDC63	Candidate	160762	CCDC63
+CCDC81	Candidate	60494	CCDC81
+CCDC88A	Candidate	55704	CCDC88A
+CCER1	Candidate	196477	CCER1
+CCKBR	Candidate	887	CCKBR
+CCNB1IP1	Known	57820	CCNB1IP1
+CCNB2	Candidate	9133	CCNB2
+CCNC	Known	892	CCNC
+CCND1	Known	595	CCND1
+CCND2	Known	894	CCND2
+CCND3	Known	896	CCND3
+CCNE1	Known	898	CCNE1
+CCNI	Candidate	10983	CCNI
+CCNL1	Candidate	57018	CCNL1
+CCNQ	Candidate	92002	CCNQ
+CCR4	Known	1233	CCR4
+CCR5	Candidate	1234	CCR5
+CCR7	Known	1236	CCR7
+CCT6B	Candidate	10693	CCT6B
+CCT8L2	Candidate	150160	CCT8L2
+CD163L1	Candidate	283316	CD163L1
+CD1B	Candidate	910	CD1B
+CD1D	Candidate	912	CD1D
+CD200	Candidate	4345	CD200
+CD209	Known	30835	CD209
+CD274	Known	29126	CD274
+CD28	Known	940	CD28
+CD36	Candidate	948	CD36
+CD3EAP	Candidate	10849	CD3EAP
+CD58	Candidate	965	CD58
+CD70	Candidate	970	CD70
+CD74	Known	972	CD74
+CD79A	Known	973	CD79A
+CD79B	Known	974	CD79B
+CD83	Candidate	9308	CD83
+CDC25C	Candidate	995	CDC25C
+CDC27	Candidate	996	CDC27
+CDC42	Candidate	998	CDC42
+CDC42BPB	Candidate	9578	CDC42BPB
+CDC42BPG	Candidate	55561	CDC42BPG
+CDC73	Known	79577	CDC73
+CDH1	Known	999	CDH1
+CDH10	Known	1008	CDH10
+CDH11	Known	1009	CDH11
+CDH12	Candidate	1010	CDH12
+CDH13	Candidate	1012	CDH13
+CDH17	Known	1015	CDH17
+CDH18	Candidate	1016	CDH18
+CDH19	Candidate	28513	CDH19
+CDH2	Candidate	1000	CDH2
+CDH23	Candidate	64072	CDH23
+CDH24	Candidate	64403	CDH24
+CDH9	Candidate	1007	CDH9
+CDHR1	Candidate	92211	CDHR1
+CDHR2	Candidate	54825	CDHR2
+CDHR3	Candidate	222256	CDHR3
+CDK12	Known	51755	CDK12
+CDK13	Candidate	8621	CDK13
+CDK14	Candidate	5218	CDK14
+CDK4	Known	1019	CDK4
+CDK6	Known	1021	CDK6
+CDKN1A	Known	1026	CDKN1A
+CDKN1B	Known	1027	CDKN1B
+CDKN2A	Known	1029	CDKN2A
+CDKN2AIP	Candidate	55602	CDKN2AIP
+CDKN2B	Candidate	1030	CDKN2B
+CDKN2C	Known	1031	CDKN2C
+CDON	Candidate	50937	CDON
+CDX2	Known	1045	CDX2
+CDX4	Candidate	1046	CDX4
+CDYL	Candidate	9425	CDYL
+CEBPA	Known	1050	CEBPA
+CELA1	Candidate	1990	CELA1
+CELF4	Candidate	56853	CELF4
+CELSR3	Candidate	1951	CELSR3
+CENPF	Candidate	1063	CENPF
+CENPJ	Candidate	55835	CENPJ
+CEP152	Candidate	22995	CEP152
+CEP170	Candidate	9859	CEP170
+CEP76	Candidate	79959	CEP76
+CEP83	Candidate	51134	CEP83
+CEP89	Known	84902	CEP89
+CFAP45	Candidate	25790	CFAP45
+CFAP47	Candidate	286464	CFAP47
+CFAP54	Candidate	144535	CFAP54
+CFAP70	Candidate	118491	CFAP70
+CFAP74	Candidate	85452	CFAP74
+CFHR2	Candidate	3080	CFHR2
+CHCHD7	Known	79145	CHCHD7
+CHD1	Candidate	1105	CHD1
+CHD2	Known	1106	CHD2
+CHD3	Candidate	1107	CHD3
+CHD4	Known	1108	CHD4
+CHD5	Candidate	26038	CHD5
+CHD6	Candidate	84181	CHD6
+CHD7	Candidate	55636	CHD7
+CHD8	Candidate	57680	CHD8
+CHD9	Candidate	80205	CHD9
+CHEK2	Known	11200	CHEK2
+CHGA	Candidate	1113	CHGA
+CHIC2	Known	26511	CHIC2
+CHMP2B	Candidate	25978	CHMP2B
+CHPF2	Candidate	54480	CHPF2
+CHPT1	Candidate	56994	CHPT1
+CHST1	Candidate	8534	CHST1
+CHST10	Candidate	9486	CHST10
+CHST11	Known	50515	CHST11
+CIC	Known	23152	CIC
+CIITA	Known	4261	CIITA
+CLASP1	Candidate	23332	CLASP1
+CLASP2	Candidate	23122	CLASP2
+CLCN4	Candidate	1183	CLCN4
+CLCN7	Candidate	1186	CLCN7
+CLEC19A	Candidate	728276	CLEC19A
+CLIP1	Known	6249	CLIP1
+CLIP2	Candidate	7461	CLIP2
+CLK3	Candidate	1198	CLK3
+CLP1	Known	10978	CLP1
+CLSTN2	Candidate	64084	CLSTN2
+CLTC	Known	1213	CLTC
+CLTCL1	Known	8218	CLTCL1
+CMKLR1	Candidate	1240	CMKLR1
+CMTR2	Candidate	55783	CMTR2
+CNBD1	Known	168975	CNBD1
+CNBP	Known	7555	CNBP
+CNGA4	Candidate	1262	CNGA4
+CNKSR1	Candidate	10256	CNKSR1
+CNOT1	Candidate	23019	CNOT1
+CNOT3	Known	4849	CNOT3
+CNOT9	Candidate	9125	CNOT9
+CNTLN	Candidate	54875	CNTLN
+CNTN1	Candidate	1272	CNTN1
+CNTN4	Candidate	152330	CNTN4
+CNTN5	Candidate	53942	CNTN5
+CNTN6	Candidate	27255	CNTN6
+CNTNAP1	Candidate	8506	CNTNAP1
+CNTNAP2	Known	26047	CNTNAP2
+CNTNAP3	Candidate	79937	CNTNAP3
+CNTNAP5	Candidate	129684	CNTNAP5
+CNTRL	Known	11064	CNTRL
+COL11A1	Candidate	1301	COL11A1
+COL12A1	Candidate	1303	COL12A1
+COL14A1	Candidate	7373	COL14A1
+COL1A1	Known	1277	COL1A1
+COL1A2	Candidate	1278	COL1A2
+COL22A1	Candidate	169044	COL22A1
+COL25A1	Candidate	84570	COL25A1
+COL2A1	Known	1280	COL2A1
+COL3A1	Known	1281	COL3A1
+COL4A1	Candidate	1282	COL4A1
+COL4A2	Candidate	1284	COL4A2
+COL5A1	Candidate	1289	COL5A1
+COL5A3	Candidate	50509	COL5A3
+COL6A3	Candidate	1293	COL6A3
+COL6A6	Candidate	131873	COL6A6
+COL7A1	Candidate	1294	COL7A1
+COL9A2	Candidate	1298	COL9A2
+COX6C	Known	1345	COX6C
+CPEB3	Known	22849	CPEB3
+CPNE1	Candidate	8904	CPNE1
+CPQ	Candidate	10404	CPQ
+CPS1	Candidate	1373	CPS1
+CRB1	Candidate	23418	CRB1
+CREB1	Known	1385	CREB1
+CREB3L1	Known	90993	CREB3L1
+CREB3L2	Known	64764	CREB3L2
+CREB3L3	Candidate	84699	CREB3L3
+CREB3L4	Candidate	148327	CREB3L4
+CREBBP	Known	1387	CREBBP
+CREBZF	Candidate	58487	CREBZF
+CRIPAK	Candidate	285464	CRIPAK
+CRLF2	Known	64109	CRLF2
+CRNKL1	Known	51340	CRNKL1
+CRTAM	Candidate	56253	CRTAM
+CRTC1	Known	23373	CRTC1
+CRTC3	Known	64784	CRTC3
+CSDE1	Candidate	7812	CSDE1
+CSF1R	Known	1436	CSF1R
+CSF3R	Known	1441	CSF3R
+CSH1	Candidate	1442	CSH1
+CSMD1	Candidate	64478	CSMD1
+CSMD2	Candidate	114784	CSMD2
+CSMD3	Known	114788	CSMD3
+CSNK1A1	Candidate	1452	CSNK1A1
+CSNK2A1	Candidate	1457	CSNK2A1
+CSNK2B	Candidate	1460	CSNK2B
+CSPG4	Candidate	1464	CSPG4
+CTCF	Known	10664	CTCF
+CTDNEP1	Candidate	23399	CTDNEP1
+CTIF	Candidate	9811	CTIF
+CTNNA1	Candidate	1495	CTNNA1
+CTNNA2	Known	1496	CTNNA2
+CTNNA3	Candidate	29119	CTNNA3
+CTNNB1	Known	1499	CTNNB1
+CTNND1	Known	1500	CTNND1
+CTNND2	Known	1501	CTNND2
+CTSS	Candidate	1520	CTSS
+CUBN	Candidate	8029	CUBN
+CUL1	Candidate	8454	CUL1
+CUL3	Known	8452	CUL3
+CUL4B	Candidate	8450	CUL4B
+CUL7	Candidate	9820	CUL7
+CUL9	Candidate	23113	CUL9
+CUX1	Known	1523	CUX1
+CX3CR1	Candidate	1524	CX3CR1
+CXCR4	Known	7852	CXCR4
+CYFIP1	Candidate	23191	CYFIP1
+CYLD	Known	1540	CYLD
+CYP2A7	Candidate	1549	CYP2A7
+CYP2C8	Known	1558	CYP2C8
+CYP2C9	Candidate	1559	CYP2C9
+CYP2E1	Candidate	1571	CYP2E1
+CYP4F22	Candidate	126410	CYP4F22
+CYP7B1	Candidate	9420	CYP7B1
+CYSLTR2	Known	57105	CYSLTR2
+DACH1	Candidate	1602	DACH1
+DACH2	Candidate	117154	DACH2
+DAO	Candidate	1610	DAO
+DAXX	Known	1616	DAXX
+DAZAP1	Candidate	26528	DAZAP1
+DBR1	Candidate	51163	DBR1
+DCAF1	Candidate	9730	DCAF1
+DCAF12L2	Known	340578	DCAF12L2
+DCAF4L2	Candidate	138009	DCAF4L2
+DCC	Known	1630	DCC
+DCHS1	Candidate	8642	DCHS1
+DCLK1	Candidate	9201	DCLK1
+DCLRE1C	Candidate	64421	DCLRE1C
+DCSTAMP	Candidate	81501	DCSTAMP
+DCTD	Candidate	1635	DCTD
+DCTN1	Known	1639	DCTN1
+DDB2	Known	1643	DDB2
+DDIT3	Known	1649	DDIT3
+DDR2	Known	4921	DDR2
+DDX10	Known	1662	DDX10
+DDX25	Candidate	29118	DDX25
+DDX3X	Known	1654	DDX3X
+DDX41	Candidate	51428	DDX41
+DDX5	Known	1655	DDX5
+DDX51	Candidate	317781	DDX51
+DDX55	Candidate	57696	DDX55
+DDX6	Known	1656	DDX6
+DDX60L	Candidate	91351	DDX60L
+DEFB115	Candidate	245929	DEFB115
+DEK	Known	7913	DEK
+DENND4B	Candidate	9909	DENND4B
+DGCR8	Known	54487	DGCR8
+DGKA	Candidate	1606	DGKA
+DGKI	Candidate	9162	DGKI
+DHX30	Candidate	22907	DHX30
+DHX58	Candidate	79132	DHX58
+DHX9	Candidate	1660	DHX9
+DIAPH1	Candidate	1729	DIAPH1
+DIAPH2	Candidate	1730	DIAPH2
+DICER1	Known	23405	DICER1
+DIP2C	Candidate	22982	DIP2C
+DIS3	Candidate	22894	DIS3
+DISP2	Candidate	85455	DISP2
+DLC1	Candidate	10395	DLC1
+DLEC1	Candidate	9940	DLEC1
+DLG3	Candidate	1741	DLG3
+DLK1	Candidate	8788	DLK1
+DLL1	Candidate	28514	DLL1
+DMD	Candidate	1756	DMD
+DMXL1	Candidate	1657	DMXL1
+DNAAF5	Candidate	54919	DNAAF5
+DNAH1	Candidate	25981	DNAH1
+DNAH11	Candidate	8701	DNAH11
+DNAH12	Candidate	201625	DNAH12
+DNAH14	Candidate	127602	DNAH14
+DNAH2	Candidate	146754	DNAH2
+DNAH3	Candidate	55567	DNAH3
+DNAH5	Candidate	1767	DNAH5
+DNAH7	Candidate	56171	DNAH7
+DNAH9	Candidate	1770	DNAH9
+DNAJB1	Known	3337	DNAJB1
+DNER	Candidate	92737	DNER
+DNM2	Known	1785	DNM2
+DNMT1	Known	1786	DNMT1
+DNMT3A	Known	1788	DNMT3A
+DNMT3B	Candidate	1789	DNMT3B
+DOCK2	Candidate	1794	DOCK2
+DOCK4	Candidate	9732	DOCK4
+DOCK8	Candidate	81704	DOCK8
+DOT1L	Candidate	84444	DOT1L
+DPP6	Candidate	1804	DPP6
+DPY19L3	Candidate	147991	DPY19L3
+DPYD	Candidate	1806	DPYD
+DRD3	Candidate	1814	DRD3
+DRD5	Candidate	1816	DRD5
+DROSHA	Known	29102	DROSHA
+DSC1	Candidate	1823	DSC1
+DSC3	Candidate	1825	DSC3
+DSE	Candidate	29940	DSE
+DSG1	Candidate	1828	DSG1
+DSG4	Candidate	147409	DSG4
+DST	Candidate	667	DST
+DTHD1	Candidate	401124	DTHD1
+DTNA	Candidate	1837	DTNA
+DTX4	Candidate	23220	DTX4
+DUSP16	Candidate	80824	DUSP16
+DUSP2	Candidate	1844	DUSP2
+DUSP7	Candidate	1849	DUSP7
+DUSP9	Candidate	1852	DUSP9
+DUXA	Candidate	503835	DUXA
+DYNC1I1	Candidate	1780	DYNC1I1
+DYRK1A	Candidate	1859	DYRK1A
+DYSF	Candidate	8291	DYSF
+E2F3	Candidate	1871	E2F3
+EBF1	Known	1879	EBF1
+ECT2	Candidate	1894	ECT2
+ECT2L	Known	345930	ECT2L
+EDAR	Candidate	10913	EDAR
+EDC4	Candidate	23644	EDC4
+EDNRB	Candidate	1910	EDNRB
+EED	Known	8726	EED
+EEF1A1	Candidate	1915	EEF1A1
+EEF2	Candidate	1938	EEF2
+EGFR	Known	1956	EGFR
+EGR2	Candidate	1959	EGR2
+EGR3	Candidate	1960	EGR3
+EI24	Candidate	9538	EI24
+EIF1AX	Known	1964	EIF1AX
+EIF2AK1	Candidate	27102	EIF2AK1
+EIF2AK4	Candidate	440275	EIF2AK4
+EIF2S2	Candidate	8894	EIF2S2
+EIF3A	Candidate	8661	EIF3A
+EIF3E	Known	3646	EIF3E
+EIF4A1	Candidate	1973	EIF4A1
+EIF4A2	Known	1974	EIF4A2
+ELAVL2	Candidate	1993	ELAVL2
+ELAVL3	Candidate	1995	ELAVL3
+ELF1	Candidate	1997	ELF1
+ELF3	Known	1999	ELF3
+ELF4	Known	2000	ELF4
+ELK4	Known	2005	ELK4
+ELL	Known	8178	ELL
+ELMO1	Candidate	9844	ELMO1
+ELN	Known	2006	ELN
+ELOC	Candidate	6921	ELOC
+EMG1	Candidate	10436	EMG1
+EML4	Known	27436	EML4
+ENTPD6	Candidate	955	ENTPD6
+EP300	Known	2033	EP300
+EP400	Candidate	57634	EP400
+EPAS1	Known	2034	EPAS1
+EPB41L3	Candidate	23136	EPB41L3
+EPC1	Candidate	80314	EPC1
+EPG5	Candidate	57724	EPG5
+EPHA1	Candidate	2041	EPHA1
+EPHA2	Candidate	1969	EPHA2
+EPHA3	Known	2042	EPHA3
+EPHA4	Candidate	2043	EPHA4
+EPHA5	Candidate	2044	EPHA5
+EPHA6	Candidate	285220	EPHA6
+EPHA7	Known	2045	EPHA7
+EPHB1	Candidate	2047	EPHB1
+EPHB4	Candidate	2050	EPHB4
+EPHB6	Candidate	2051	EPHB6
+EPPK1	Candidate	83481	EPPK1
+EPRS	Candidate	2058	EPRS
+EPS15	Known	2060	EPS15
+EPYC	Candidate	1833	EPYC
+ERBB2	Known	2064	ERBB2
+ERBB3	Known	2065	ERBB3
+ERBB4	Known	2066	ERBB4
+ERBIN	Candidate	55914	ERBIN
+ERC1	Known	23085	ERC1
+ERCC2	Known	2068	ERCC2
+ERCC3	Known	2071	ERCC3
+ERCC4	Known	2072	ERCC4
+ERF	Candidate	2077	ERF
+ERG	Known	2078	ERG
+ERRFI1	Candidate	54206	ERRFI1
+ESPL1	Candidate	9700	ESPL1
+ESR1	Known	2099	ESR1
+ESRRG	Candidate	2104	ESRRG
+ETNK1	Known	55500	ETNK1
+ETS1	Candidate	2113	ETS1
+ETV1	Known	2115	ETV1
+ETV4	Known	2118	ETV4
+ETV5	Known	2119	ETV5
+ETV6	Known	2120	ETV6
+EVC2	Candidate	132884	EVC2
+EVPL	Candidate	2125	EVPL
+EWSR1	Known	2130	EWSR1
+EXOC2	Candidate	55770	EXOC2
+EXOC8	Candidate	149371	EXOC8
+EXPH5	Candidate	23086	EXPH5
+EXT1	Known	2131	EXT1
+EXT2	Known	2132	EXT2
+EYA4	Candidate	2070	EYA4
+EYS	Candidate	346007	EYS
+EZH1	Candidate	2145	EZH1
+EZH2	Known	2146	EZH2
+EZR	Known	7430	EZR
+F5	Candidate	2153	F5
+F8	Candidate	2157	F8
+FAAH2	Candidate	158584	FAAH2
+FAM111B	Candidate	374393	FAM111B
+FAM117A	Candidate	81558	FAM117A
+FAM118B	Candidate	79607	FAM118B
+FAM126B	Candidate	285172	FAM126B
+FAM131B	Known	9715	FAM131B
+FAM133A	Candidate	286499	FAM133A
+FAM135B	Known	51059	FAM135B
+FAM166A	Candidate	401565	FAM166A
+FAM171A1	Candidate	221061	FAM171A1
+FAM171B	Candidate	165215	FAM171B
+FAM46C	Known	54855	FAM46C
+FAM46D	Candidate	169966	FAM46D
+FAM47C	Known	442444	FAM47C
+FAM50A	Candidate	9130	FAM50A
+FAM72D	Candidate	728833	FAM72D
+FAM92B	Candidate	339145	FAM92B
+FANCA	Known	2175	FANCA
+FANCC	Known	2176	FANCC
+FANCD2	Known	2177	FANCD2
+FANCE	Known	2178	FANCE
+FANCF	Known	2188	FANCF
+FANCG	Known	2189	FANCG
+FANCM	Candidate	57697	FANCM
+FANK1	Candidate	92565	FANK1
+FAS	Known	355	FAS
+FAT1	Known	2195	FAT1
+FAT2	Candidate	2196	FAT2
+FAT3	Known	120114	FAT3
+FAT4	Known	79633	FAT4
+FBLN2	Known	2199	FBLN2
+FBN2	Candidate	2201	FBN2
+FBXO11	Known	80204	FBXO11
+FBXO28	Candidate	23219	FBXO28
+FBXO31	Candidate	79791	FBXO31
+FBXO32	Candidate	114907	FBXO32
+FBXW7	Known	55294	FBXW7
+FCER1A	Candidate	2205	FCER1A
+FCGR2B	Known	2213	FCGR2B
+FCRL1	Candidate	115350	FCRL1
+FCRL4	Known	83417	FCRL4
+FEN1	Known	2237	FEN1
+FES	Known	2242	FES
+FEV	Known	54738	FEV
+FGA	Candidate	2243	FGA
+FGF19	Candidate	9965	FGF19
+FGF2	Candidate	2247	FGF2
+FGF5	Candidate	2250	FGF5
+FGFBP1	Candidate	9982	FGFBP1
+FGFR1	Known	2260	FGFR1
+FGFR1OP	Known	11116	FGFR1OP
+FGFR2	Known	2263	FGFR2
+FGFR3	Known	2261	FGFR3
+FGFR4	Known	2264	FGFR4
+FH	Known	2271	FH
+FHIT	Known	2272	FHIT
+FHOD1	Candidate	29109	FHOD1
+FIP1L1	Known	81608	FIP1L1
+FKBP9	Known	11328	FKBP9
+FLCN	Known	201163	FLCN
+FLG	Candidate	2312	FLG
+FLI1	Known	2313	FLI1
+FLNA	Known	2316	FLNA
+FLT1	Candidate	2321	FLT1
+FLT3	Known	2322	FLT3
+FLT4	Known	2324	FLT4
+FLYWCH1	Candidate	84256	FLYWCH1
+FMN2	Candidate	56776	FMN2
+FMNL3	Candidate	91010	FMNL3
+FMR1	Candidate	2332	FMR1
+FNBP1	Known	23048	FNBP1
+FOLH1	Candidate	2346	FOLH1
+FOXA1	Known	3169	FOXA1
+FOXA2	Candidate	3170	FOXA2
+FOXB2	Candidate	442425	FOXB2
+FOXE1	Candidate	2304	FOXE1
+FOXK1	Candidate	221937	FOXK1
+FOXK2	Candidate	3607	FOXK2
+FOXL2	Known	668	FOXL2
+FOXM1	Candidate	2305	FOXM1
+FOXO1	Known	2308	FOXO1
+FOXO3	Known	2309	FOXO3
+FOXO4	Known	4303	FOXO4
+FOXP1	Known	27086	FOXP1
+FOXQ1	Candidate	94234	FOXQ1
+FOXR1	Known	283150	FOXR1
+FOXR2	Candidate	139628	FOXR2
+FPR1	Candidate	2357	FPR1
+FREM2	Candidate	341640	FREM2
+FRMD7	Candidate	90167	FRMD7
+FRMPD2	Candidate	143162	FRMPD2
+FRMPD4	Candidate	9758	FRMPD4
+FSCB	Candidate	84075	FSCB
+FSIP1	Candidate	161835	FSIP1
+FSTL3	Known	10272	FSTL3
+FSTL5	Candidate	56884	FSTL5
+FTCD	Candidate	10841	FTCD
+FUBP1	Known	8880	FUBP1
+FUK	Candidate	197258	FUK
+FUS	Known	2521	FUS
+FXR1	Candidate	8087	FXR1
+FYB2	Candidate	199920	FYB2
+FYN	Candidate	2534	FYN
+FZD1	Candidate	8321	FZD1
+FZD3	Candidate	7976	FZD3
+G3BP1	Candidate	10146	G3BP1
+G6PC	Candidate	2538	G6PC
+GABRA1	Candidate	2554	GABRA1
+GABRA6	Candidate	2559	GABRA6
+GABRB2	Candidate	2561	GABRB2
+GABRG1	Candidate	2565	GABRG1
+GAL3ST1	Candidate	9514	GAL3ST1
+GALNT13	Candidate	114805	GALNT13
+GAS7	Known	8522	GAS7
+GATA1	Known	2623	GATA1
+GATA2	Known	2624	GATA2
+GATA3	Known	2625	GATA3
+GBE1	Candidate	2632	GBE1
+GCSAML	Candidate	148823	GCSAML
+GDF5	Candidate	8200	GDF5
+GIGYF2	Candidate	26058	GIGYF2
+GLI1	Known	2735	GLI1
+GLI3	Candidate	2737	GLI3
+GLIPR2	Candidate	152007	GLIPR2
+GLIS2	Candidate	84662	GLIS2
+GLRA3	Candidate	8001	GLRA3
+GLT8D2	Candidate	83468	GLT8D2
+GLYR1	Candidate	84656	GLYR1
+GML	Candidate	2765	GML
+GMPS	Known	8833	GMPS
+GNA11	Known	2767	GNA11
+GNA12	Candidate	2768	GNA12
+GNA13	Candidate	10672	GNA13
+GNA14	Candidate	9630	GNA14
+GNA15	Candidate	2769	GNA15
+GNAI2	Candidate	2771	GNAI2
+GNAQ	Known	2776	GNAQ
+GNAS	Known	2778	GNAS
+GNAT1	Candidate	2779	GNAT1
+GNB1	Candidate	2782	GNB1
+GNPTAB	Candidate	79158	GNPTAB
+GOLGA5	Known	9950	GOLGA5
+GOLGA6L6	Candidate	727832	GOLGA6L6
+GOPC	Known	57120	GOPC
+GORASP1	Candidate	64689	GORASP1
+GOT1	Candidate	2805	GOT1
+GPAM	Candidate	57678	GPAM
+GPAT4	Candidate	137964	GPAT4
+GPATCH4	Candidate	54865	GPATCH4
+GPC3	Known	2719	GPC3
+GPC5	Known	2262	GPC5
+GPC6	Candidate	10082	GPC6
+GPHN	Known	10243	GPHN
+GPR174	Candidate	84636	GPR174
+GPR183	Candidate	1880	GPR183
+GPR32	Candidate	2854	GPR32
+GPRIN1	Candidate	114787	GPRIN1
+GPRIN2	Candidate	9721	GPRIN2
+GPS1	Candidate	2873	GPS1
+GPS2	Candidate	2874	GPS2
+GPX5	Candidate	2880	GPX5
+GRB2	Candidate	2885	GRB2
+GRHPR	Candidate	9380	GRHPR
+GRIA2	Candidate	2891	GRIA2
+GRIA3	Candidate	2892	GRIA3
+GRIK3	Candidate	2899	GRIK3
+GRIN2A	Known	2903	GRIN2A
+GRIN2D	Candidate	2906	GRIN2D
+GRM1	Candidate	2911	GRM1
+GRM3	Known	2913	GRM3
+GRM8	Candidate	2918	GRM8
+GSDME	Candidate	1687	GSDME
+GTF2I	Candidate	2969	GTF2I
+GUCY1A2	Candidate	2977	GUCY1A2
+GUSB	Candidate	2990	GUSB
+GXYLT1	Candidate	283464	GXYLT1
+H1FOO	Candidate	132243	H1FOO
+H2AFV	Candidate	94239	H2AFV
+H3F3A	Known	3020	H3F3A
+H3F3B	Known	3021	H3F3B
+H3F3C	Candidate	440093	H3F3C
+HAVCR1	Candidate	26762	HAVCR1
+HCN1	Candidate	348980	HCN1
+HDAC2	Candidate	3066	HDAC2
+HDAC7	Candidate	51564	HDAC7
+HDAC9	Candidate	9734	HDAC9
+HECTD1	Candidate	25831	HECTD1
+HECW1	Candidate	23072	HECW1
+HECW2	Candidate	57520	HECW2
+HELZ2	Candidate	85441	HELZ2
+HEPACAM2	Candidate	253012	HEPACAM2
+HERC1	Candidate	8925	HERC1
+HERC2	Candidate	8924	HERC2
+HERPUD1	Known	9709	HERPUD1
+HES1	Candidate	3280	HES1
+HEXA	Candidate	3073	HEXA
+HEY1	Known	23462	HEY1
+HGF	Candidate	3082	HGF
+HHAT	Candidate	55733	HHAT
+HIF1A	Known	3091	HIF1A
+HIKESHI	Candidate	51501	HIKESHI
+HINFP	Candidate	25988	HINFP
+HIP1	Known	3092	HIP1
+HIST1H1B	Candidate	3009	HIST1H1B
+HIST1H1C	Candidate	3006	HIST1H1C
+HIST1H1D	Candidate	3007	HIST1H1D
+HIST1H1E	Candidate	3008	HIST1H1E
+HIST1H2AC	Candidate	8334	HIST1H2AC
+HIST1H2AD	Candidate	3013	HIST1H2AD
+HIST1H2AG	Candidate	8969	HIST1H2AG
+HIST1H2AL	Candidate	8332	HIST1H2AL
+HIST1H2AM	Candidate	8336	HIST1H2AM
+HIST1H2BC	Candidate	8347	HIST1H2BC
+HIST1H2BD	Candidate	3017	HIST1H2BD
+HIST1H2BE	Candidate	8344	HIST1H2BE
+HIST1H2BF	Candidate	8343	HIST1H2BF
+HIST1H2BG	Candidate	8339	HIST1H2BG
+HIST1H2BH	Candidate	8345	HIST1H2BH
+HIST1H2BJ	Candidate	8970	HIST1H2BJ
+HIST1H2BK	Candidate	85236	HIST1H2BK
+HIST1H2BO	Candidate	8348	HIST1H2BO
+HIST1H3B	Known	8358	HIST1H3B
+HIST1H3C	Candidate	8352	HIST1H3C
+HIST1H3D	Candidate	8351	HIST1H3D
+HIST1H3G	Candidate	8355	HIST1H3G
+HIST1H3H	Candidate	8357	HIST1H3H
+HIST1H4B	Candidate	8366	HIST1H4B
+HIST1H4D	Candidate	8360	HIST1H4D
+HIST1H4E	Candidate	8367	HIST1H4E
+HIST1H4H	Candidate	8365	HIST1H4H
+HIST1H4I	Known	8294	HIST1H4I
+HIST2H2AC	Candidate	8338	HIST2H2AC
+HIVEP1	Candidate	3096	HIVEP1
+HK3	Candidate	3101	HK3
+HLA-A	Known	3105	HLA-A
+HLA-B	Candidate	3106	HLA-B
+HLA-DRB1	Candidate	3123	HLA-DRB1
+HLF	Known	3131	HLF
+HMCN1	Candidate	83872	HMCN1
+HMGA1	Known	3159	HMGA1
+HMGA2	Known	8091	HMGA2
+HMGB1	Candidate	3146	HMGB1
+HNF1A	Known	6927	HNF1A
+HNF1B	Candidate	6928	HNF1B
+HNF4A	Candidate	3172	HNF4A
+HNRNPA2B1	Known	3181	HNRNPA2B1
+HNRNPK	Candidate	3190	HNRNPK
+HNRNPU	Candidate	3192	HNRNPU
+HOOK3	Known	84376	HOOK3
+HORMAD1	Candidate	84072	HORMAD1
+HOXA10	Candidate	3206	HOXA10
+HOXA11	Known	3207	HOXA11
+HOXA13	Known	3209	HOXA13
+HOXA7	Candidate	3204	HOXA7
+HOXA9	Known	3205	HOXA9
+HOXC11	Known	3227	HOXC11
+HOXC13	Known	3229	HOXC13
+HOXD11	Known	3237	HOXD11
+HOXD13	Known	3239	HOXD13
+HPD	Candidate	3242	HPD
+HRAS	Known	3265	HRAS
+HRNR	Candidate	388697	HRNR
+HSF1	Candidate	3297	HSF1
+HSP90AA1	Known	3320	HSP90AA1
+HSP90AB1	Known	3326	HSP90AB1
+HSPA1L	Candidate	3305	HSPA1L
+HSPA4	Candidate	3308	HSPA4
+HSPB8	Candidate	26353	HSPB8
+HSPG2	Candidate	3339	HSPG2
+HTR1E	Candidate	3354	HTR1E
+HTR3C	Candidate	170572	HTR3C
+HTRA1	Candidate	5654	HTRA1
+HUWE1	Candidate	10075	HUWE1
+HVCN1	Candidate	84329	HVCN1
+HYDIN	Candidate	54768	HYDIN
+ID3	Known	3399	ID3
+IDH1	Known	3417	IDH1
+IDH2	Known	3418	IDH2
+IFI27	Candidate	3429	IFI27
+IFIT3	Candidate	3437	IFIT3
+IFT140	Candidate	9742	IFT140
+IGF1R	Candidate	3480	IGF1R
+IGF2	Candidate	3481	IGF2
+IGF2BP2	Known	10644	IGF2BP2
+IGF2R	Candidate	3482	IGF2R
+IGFN1	Candidate	91156	IGFN1
+IGLL5	Candidate	100423062	IGLL5
+IGSF10	Candidate	285313	IGSF10
+IKBKB	Known	3551	IKBKB
+IKZF1	Known	10320	IKZF1
+IKZF2	Candidate	22807	IKZF2
+IKZF3	Candidate	22806	IKZF3
+IL13RA1	Candidate	3597	IL13RA1
+IL18RAP	Candidate	8807	IL18RAP
+IL1A	Candidate	3552	IL1A
+IL1B	Candidate	3553	IL1B
+IL1RL1	Candidate	9173	IL1RL1
+IL2	Known	3558	IL2
+IL21R	Known	50615	IL21R
+IL2RG	Candidate	3561	IL2RG
+IL36A	Candidate	27179	IL36A
+IL4R	Candidate	3566	IL4R
+IL6ST	Known	3572	IL6ST
+IL7R	Known	3575	IL7R
+IMP4	Candidate	92856	IMP4
+IMPG2	Candidate	50939	IMPG2
+ING1	Candidate	3621	ING1
+INHBA	Candidate	3624	INHBA
+INO80	Candidate	54617	INO80
+INPP4A	Candidate	3631	INPP4A
+INPPL1	Candidate	3636	INPPL1
+INSR	Candidate	3643	INSR
+INTS12	Candidate	57117	INTS12
+IPO5	Candidate	3843	IPO5
+IPO7	Candidate	10527	IPO7
+IQCG	Candidate	84223	IQCG
+IQGAP2	Candidate	10788	IQGAP2
+IRAK4	Candidate	51135	IRAK4
+IRF2	Candidate	3660	IRF2
+IRF2BP2	Candidate	359948	IRF2BP2
+IRF4	Known	3662	IRF4
+IRF5	Candidate	3663	IRF5
+IRF6	Candidate	3664	IRF6
+IRF7	Candidate	3665	IRF7
+IRF8	Candidate	3394	IRF8
+IRS1	Candidate	3667	IRS1
+IRS4	Known	8471	IRS4
+IRX6	Candidate	79190	IRX6
+ISX	Known	91464	ISX
+ITCH	Candidate	83737	ITCH
+ITGA4	Candidate	3676	ITGA4
+ITGAE	Candidate	3682	ITGAE
+ITGAV	Known	3685	ITGAV
+ITGB7	Candidate	3695	ITGB7
+ITIH1	Candidate	3697	ITIH1
+ITK	Known	3702	ITK
+ITLN1	Candidate	55600	ITLN1
+ITPKB	Candidate	3707	ITPKB
+ITPR3	Candidate	3710	ITPR3
+IWS1	Candidate	55677	IWS1
+JAG1	Candidate	182	JAG1
+JAK1	Known	3716	JAK1
+JAK2	Known	3717	JAK2
+JAK3	Known	3718	JAK3
+JAKMIP2	Candidate	9832	JAKMIP2
+JAZF1	Known	221895	JAZF1
+JUN	Known	3725	JUN
+KALRN	Candidate	8997	KALRN
+KANSL1	Candidate	284058	KANSL1
+KARS	Candidate	3735	KARS
+KAT6A	Known	7994	KAT6A
+KAT6B	Known	23522	KAT6B
+KAT7	Known	11143	KAT7
+KBTBD11	Candidate	9920	KBTBD11
+KBTBD4	Candidate	55709	KBTBD4
+KCNA4	Candidate	3739	KCNA4
+KCNA6	Candidate	3742	KCNA6
+KCNAB1	Candidate	7881	KCNAB1
+KCNB2	Candidate	9312	KCNB2
+KCNJ5	Known	3762	KCNJ5
+KCNN3	Candidate	3782	KCNN3
+KCNU1	Candidate	157855	KCNU1
+KCTD8	Candidate	386617	KCTD8
+KDM1A	Candidate	23028	KDM1A
+KDM1B	Candidate	221656	KDM1B
+KDM2A	Candidate	22992	KDM2A
+KDM2B	Candidate	84678	KDM2B
+KDM5A	Known	5927	KDM5A
+KDM5C	Known	8242	KDM5C
+KDM6A	Known	7403	KDM6A
+KDR	Known	3791	KDR
+KDSR	Known	2531	KDSR
+KEAP1	Known	9817	KEAP1
+KEL	Candidate	3792	KEL
+KHDRBS2	Candidate	202559	KHDRBS2
+KHSRP	Candidate	8570	KHSRP
+KIAA1024	Candidate	23251	KIAA1024
+KIAA1211	Candidate	57482	KIAA1211
+KIAA1549	Known	57670	KIAA1549
+KIAA1551	Candidate	55196	KIAA1551
+KIF16B	Candidate	55614	KIF16B
+KIF1A	Candidate	547	KIF1A
+KIF1B	Candidate	23095	KIF1B
+KIF21A	Candidate	55605	KIF21A
+KIF21B	Candidate	23046	KIF21B
+KIF27	Candidate	55582	KIF27
+KIF2B	Candidate	84643	KIF2B
+KIF5B	Known	3799	KIF5B
+KIT	Known	3815	KIT
+KLF2	Candidate	10365	KLF2
+KLF4	Known	9314	KLF4
+KLF5	Candidate	688	KLF5
+KLF6	Known	1316	KLF6
+KLHDC4	Candidate	54758	KLHDC4
+KLHL5	Candidate	51088	KLHL5
+KLHL6	Candidate	89857	KLHL6
+KLHL8	Candidate	57563	KLHL8
+KLK2	Known	3817	KLK2
+KMO	Candidate	8564	KMO
+KMT2A	Known	4297	KMT2A
+KMT2B	Candidate	9757	KMT2B
+KMT2C	Known	58508	KMT2C
+KMT2D	Known	8085	KMT2D
+KMT2E	Candidate	55904	KMT2E
+KNDC1	Candidate	85442	KNDC1
+KNL1	Known	57082	KNL1
+KNSTRN	Known	90417	KNSTRN
+KPNB1	Candidate	3837	KPNB1
+KRAS	Known	3845	KRAS
+KREMEN1	Candidate	83999	KREMEN1
+KRT13	Candidate	3860	KRT13
+KRT15	Candidate	3866	KRT15
+KRT222	Candidate	125113	KRT222
+KRTAP12-1	Candidate	353332	KRTAP12-1
+KRTAP13-3	Candidate	337960	KRTAP13-3
+KRTAP20-2	Candidate	337976	KRTAP20-2
+KRTAP4-3	Candidate	85290	KRTAP4-3
+KRTAP4-5	Candidate	85289	KRTAP4-5
+KRTAP5-5	Candidate	439915	KRTAP5-5
+KTN1	Known	3895	KTN1
+LAMA2	Candidate	3908	LAMA2
+LAMA3	Candidate	3909	LAMA3
+LAMA4	Candidate	3910	LAMA4
+LAMC1	Candidate	3915	LAMC1
+LAPTM4B	Candidate	55353	LAPTM4B
+LARP4B	Known	23185	LARP4B
+LASP1	Known	3927	LASP1
+LATS1	Candidate	9113	LATS1
+LATS2	Candidate	26524	LATS2
+LBP	Candidate	3929	LBP
+LCE4A	Candidate	199834	LCE4A
+LCK	Known	3932	LCK
+LCP1	Known	3936	LCP1
+LCTL	Candidate	197021	LCTL
+LDB1	Candidate	8861	LDB1
+LDLRAD1	Candidate	388633	LDLRAD1
+LEF1	Known	51176	LEF1
+LEMD2	Candidate	221496	LEMD2
+LEMD3	Candidate	23592	LEMD3
+LEPROTL1	Known	23484	LEPROTL1
+LETM1	Candidate	3954	LETM1
+LFNG	Candidate	3955	LFNG
+LGALS1	Candidate	3956	LGALS1
+LHFPL6	Known	10186	LHFPL6
+LIFR	Known	3977	LIFR
+LILRB1	Candidate	10859	LILRB1
+LIMCH1	Candidate	22998	LIMCH1
+LIMK1	Candidate	3984	LIMK1
+LLGL1	Candidate	3996	LLGL1
+LMCD1	Candidate	29995	LMCD1
+LMNA	Known	4000	LMNA
+LMO1	Known	4004	LMO1
+LMO2	Known	4005	LMO2
+LMX1A	Candidate	4009	LMX1A
+LOXHD1	Candidate	125336	LOXHD1
+LPAR4	Candidate	2846	LPAR4
+LPP	Known	4026	LPP
+LRFN5	Candidate	145581	LRFN5
+LRIG1	Candidate	26018	LRIG1
+LRIG2	Candidate	9860	LRIG2
+LRIG3	Known	121227	LRIG3
+LRP1	Candidate	4035	LRP1
+LRP1B	Known	53353	LRP1B
+LRP2	Candidate	4036	LRP2
+LRRC17	Candidate	10234	LRRC17
+LRRC37A3	Candidate	374819	LRRC37A3
+LRRC55	Candidate	219527	LRRC55
+LRRC7	Candidate	57554	LRRC7
+LRRIQ1	Candidate	84125	LRRIQ1
+LRRIQ3	Candidate	127255	LRRIQ3
+LRRK1	Candidate	79705	LRRK1
+LRRK2	Candidate	120892	LRRK2
+LRRN3	Candidate	54674	LRRN3
+LRRTM1	Candidate	347730	LRRTM1
+LRRTM4	Candidate	80059	LRRTM4
+LSM14A	Known	26065	LSM14A
+LTA4H	Candidate	4048	LTA4H
+LTBP2	Candidate	4053	LTBP2
+LTBP4	Candidate	8425	LTBP4
+LTK	Candidate	4058	LTK
+LUM	Candidate	4060	LUM
+LUZP2	Candidate	338645	LUZP2
+LYL1	Known	4066	LYL1
+LYN	Candidate	4067	LYN
+LYRM9	Candidate	201229	LYRM9
+LZTR1	Known	8216	LZTR1
+MACC1	Candidate	346389	MACC1
+MACF1	Candidate	23499	MACF1
+MAF	Known	4094	MAF
+MAFA	Candidate	389692	MAFA
+MAFB	Known	9935	MAFB
+MAGEA1	Candidate	4100	MAGEA1
+MAGEA6	Candidate	4105	MAGEA6
+MAGEC1	Candidate	9947	MAGEC1
+MAGEC2	Candidate	51438	MAGEC2
+MAGEC3	Candidate	139081	MAGEC3
+MAGED1	Candidate	9500	MAGED1
+MAGI2	Candidate	9863	MAGI2
+MALRD1	Candidate	340895	MALRD1
+MALT1	Known	10892	MALT1
+MAML1	Candidate	9794	MAML1
+MAML2	Known	84441	MAML2
+MAML3	Candidate	55534	MAML3
+MAMSTR	Candidate	284358	MAMSTR
+MAP2K1	Known	5604	MAP2K1
+MAP2K2	Known	5605	MAP2K2
+MAP2K3	Candidate	5606	MAP2K3
+MAP2K4	Known	6416	MAP2K4
+MAP2K7	Candidate	5609	MAP2K7
+MAP3K1	Known	4214	MAP3K1
+MAP3K12	Candidate	7786	MAP3K12
+MAP3K13	Known	9175	MAP3K13
+MAP3K21	Candidate	84451	MAP3K21
+MAP3K4	Candidate	4216	MAP3K4
+MAP3K5	Candidate	4217	MAP3K5
+MAP3K9	Candidate	4293	MAP3K9
+MAP4K3	Candidate	8491	MAP4K3
+MAP7	Candidate	9053	MAP7
+MAPK1	Known	5594	MAPK1
+MAPK7	Candidate	5598	MAPK7
+MAPK8IP1	Candidate	9479	MAPK8IP1
+MAPKAPK5	Candidate	8550	MAPKAPK5
+MARK2	Candidate	2011	MARK2
+MARK3	Candidate	4140	MARK3
+MAS1L	Candidate	116511	MAS1L
+MAST3	Candidate	23031	MAST3
+MAX	Known	4149	MAX
+MB21D2	Known	151963	MB21D2
+MBD1	Candidate	4152	MBD1
+MCHR1	Candidate	2847	MCHR1
+MCHR2	Candidate	84539	MCHR2
+MCL1	Candidate	4170	MCL1
+MCMBP	Candidate	79892	MCMBP
+MDC1	Candidate	9656	MDC1
+MDM2	Known	4193	MDM2
+MDM4	Known	4194	MDM4
+MDS2	Known	259283	MDS2
+MECOM	Known	2122	MECOM
+MED1	Candidate	5469	MED1
+MED12	Known	9968	MED12
+MED12L	Candidate	116931	MED12L
+MED13	Candidate	9969	MED13
+MED23	Candidate	9439	MED23
+MEF2B	Candidate	100271849	MEF2B
+MEF2C	Candidate	4208	MEF2C
+MEF2D	Candidate	4209	MEF2D
+MEN1	Known	4221	MEN1
+MEP1A	Candidate	4224	MEP1A
+MET	Known	4233	MET
+METTL14	Candidate	57721	METTL14
+METTL3	Candidate	56339	METTL3
+MGA	Candidate	23269	MGA
+MGAM	Candidate	8972	MGAM
+MGAT3	Candidate	4248	MGAT3
+MGMT	Known	4255	MGMT
+MICALCL	Candidate	84953	MICALCL
+MIER3	Candidate	166968	MIER3
+MITF	Known	4286	MITF
+MKI67	Candidate	4288	MKI67
+MKL1	Known	57591	MKL1
+MKRN3	Candidate	7681	MKRN3
+MLF1	Known	4291	MLF1
+MLH1	Known	4292	MLH1
+MLH3	Candidate	27030	MLH3
+MLLT1	Known	4298	MLLT1
+MLLT10	Known	8028	MLLT10
+MLLT11	Known	10962	MLLT11
+MLLT3	Known	4300	MLLT3
+MLLT6	Known	4302	MLLT6
+MLXIPL	Candidate	51085	MLXIPL
+MMP13	Candidate	4322	MMP13
+MMS22L	Candidate	253714	MMS22L
+MN1	Known	4330	MN1
+MNAT1	Candidate	4331	MNAT1
+MNX1	Known	3110	MNX1
+MORC4	Candidate	79710	MORC4
+MOS	Candidate	4342	MOS
+MOV10	Candidate	4343	MOV10
+MPEG1	Candidate	219972	MPEG1
+MPL	Known	4352	MPL
+MPO	Candidate	4353	MPO
+MRAS	Candidate	22808	MRAS
+MROH2B	Candidate	133558	MROH2B
+MRPL18	Candidate	29074	MRPL18
+MRPS21	Candidate	54460	MRPS21
+MRPS31	Candidate	10240	MRPS31
+MRVI1	Candidate	10335	MRVI1
+MSH2	Known	4436	MSH2
+MSH3	Candidate	4437	MSH3
+MSH5	Candidate	4439	MSH5
+MSH6	Known	2956	MSH6
+MSI2	Known	124540	MSI2
+MSN	Known	4478	MSN
+MSR1	Candidate	4481	MSR1
+MST1	Candidate	4485	MST1
+MST1R	Candidate	4486	MST1R
+MTCP1	Known	4515	MTCP1
+MTHFR	Candidate	4524	MTHFR
+MTMR8	Candidate	55613	MTMR8
+MTOR	Known	2475	MTOR
+MTUS2	Candidate	23281	MTUS2
+MUC1	Known	4582	MUC1
+MUC16	Known	94025	MUC16
+MUC17	Candidate	140453	MUC17
+MUC2	Candidate	4583	MUC2
+MUC4	Known	4585	MUC4
+MUC6	Candidate	4588	MUC6
+MUTYH	Known	4595	MUTYH
+MXRA5	Candidate	25878	MXRA5
+MYB	Known	4602	MYB
+MYBL1	Candidate	4603	MYBL1
+MYBL2	Candidate	4605	MYBL2
+MYC	Known	4609	MYC
+MYCBP2	Candidate	23077	MYCBP2
+MYCL	Known	4610	MYCL
+MYCN	Known	4613	MYCN
+MYD88	Known	4615	MYD88
+MYH11	Known	4629	MYH11
+MYH2	Candidate	4620	MYH2
+MYH4	Candidate	4622	MYH4
+MYH7	Candidate	4625	MYH7
+MYH9	Known	4627	MYH9
+MYL12A	Candidate	10627	MYL12A
+MYO18B	Candidate	84700	MYO18B
+MYO1B	Candidate	4430	MYO1B
+MYO1G	Candidate	64005	MYO1G
+MYO5A	Known	4644	MYO5A
+MYO9A	Candidate	4649	MYO9A
+MYOCD	Candidate	93649	MYOCD
+MYOD1	Known	4654	MYOD1
+MYOM2	Candidate	9172	MYOM2
+MYOM3	Candidate	127294	MYOM3
+MYT1	Candidate	4661	MYT1
+N4BP1	Candidate	9683	N4BP1
+N4BP2	Known	55728	N4BP2
+NAB2	Known	4665	NAB2
+NACA	Known	4666	NACA
+NADK	Candidate	65220	NADK
+NALCN	Candidate	259232	NALCN
+NAT10	Candidate	55226	NAT10
+NAV1	Candidate	89796	NAV1
+NAV3	Candidate	89795	NAV3
+NBEA	Known	26960	NBEA
+NBL1	Candidate	4681	NBL1
+NBN	Known	4683	NBN
+NBPF1	Candidate	55672	NBPF1
+NCAM2	Candidate	4685	NCAM2
+NCAPD2	Candidate	9918	NCAPD2
+NCAPD3	Candidate	23310	NCAPD3
+NCAPG2	Candidate	54892	NCAPG2
+NCAPH2	Candidate	29781	NCAPH2
+NCF2	Candidate	4688	NCF2
+NCKIPSD	Known	51517	NCKIPSD
+NCOA1	Known	8648	NCOA1
+NCOA2	Known	10499	NCOA2
+NCOA3	Candidate	8202	NCOA3
+NCOA4	Known	8031	NCOA4
+NCOR1	Known	9611	NCOR1
+NCOR2	Known	9612	NCOR2
+NCSTN	Candidate	23385	NCSTN
+NDC80	Candidate	10403	NDC80
+NDRG1	Known	10397	NDRG1
+NDUFB9	Candidate	4715	NDUFB9
+NDUFV2	Candidate	4729	NDUFV2
+NEB	Candidate	4703	NEB
+NEDD4	Candidate	4734	NEDD4
+NEFH	Candidate	4744	NEFH
+NEK2	Candidate	4751	NEK2
+NETO2	Candidate	81831	NETO2
+NEURL4	Candidate	84461	NEURL4
+NEUROG2	Candidate	63973	NEUROG2
+NF1	Known	4763	NF1
+NF2	Known	4771	NF2
+NFAT5	Candidate	10725	NFAT5
+NFATC2	Known	4773	NFATC2
+NFE2L2	Known	4780	NFE2L2
+NFE2L3	Candidate	9603	NFE2L3
+NFIB	Known	4781	NFIB
+NFKB2	Known	4791	NFKB2
+NFKBIA	Candidate	4792	NFKBIA
+NFKBIE	Known	4794	NFKBIE
+NGEF	Candidate	25791	NGEF
+NID1	Candidate	4811	NID1
+NIN	Known	51199	NIN
+NIPA2	Candidate	81614	NIPA2
+NIPBL	Candidate	25836	NIPBL
+NKTR	Candidate	4820	NKTR
+NKX2-1	Known	7080	NKX2-1
+NKX3-1	Candidate	4824	NKX3-1
+NLN	Candidate	57486	NLN
+NLRC5	Candidate	84166	NLRC5
+NLRP1	Candidate	22861	NLRP1
+NLRP3	Candidate	114548	NLRP3
+NLRP5	Candidate	126206	NLRP5
+NMBR	Candidate	4829	NMBR
+NMRK2	Candidate	27231	NMRK2
+NONO	Known	4841	NONO
+NOP58	Candidate	51602	NOP58
+NOTCH1	Known	4851	NOTCH1
+NOTCH2	Known	4853	NOTCH2
+NOTCH2NL	Candidate	388677	NOTCH2NL
+NOTCH3	Candidate	4854	NOTCH3
+NOTCH4	Candidate	4855	NOTCH4
+NOXA1	Candidate	10811	NOXA1
+NPAP1	Candidate	23742	NPAP1
+NPM1	Known	4869	NPM1
+NPNT	Candidate	255743	NPNT
+NR1H4	Candidate	9971	NR1H4
+NR3C1	Candidate	2908	NR3C1
+NR3C2	Candidate	4306	NR3C2
+NR4A2	Candidate	4929	NR4A2
+NR4A3	Known	8013	NR4A3
+NRAS	Known	4893	NRAS
+NRG1	Known	3084	NRG1
+NRG2	Candidate	9542	NRG2
+NRG3	Candidate	10718	NRG3
+NRIP1	Candidate	8204	NRIP1
+NRK	Candidate	203447	NRK
+NRXN1	Candidate	9378	NRXN1
+NRXN2	Candidate	9379	NRXN2
+NRXN3	Candidate	9369	NRXN3
+NSD1	Known	64324	NSD1
+NSD2	Known	7468	NSD2
+NSD3	Known	54904	NSD3
+NSMAF	Candidate	8439	NSMAF
+NSMCE2	Candidate	286053	NSMCE2
+NT5C2	Known	22978	NT5C2
+NTHL1	Known	4913	NTHL1
+NTN4	Candidate	59277	NTN4
+NTRK1	Known	4914	NTRK1
+NTRK2	Candidate	4915	NTRK2
+NTRK3	Known	4916	NTRK3
+NUAK1	Candidate	9891	NUAK1
+NUDT11	Candidate	55190	NUDT11
+NUDT14	Candidate	256281	NUDT14
+NUMA1	Known	4926	NUMA1
+NUP133	Candidate	55746	NUP133
+NUP210L	Candidate	91181	NUP210L
+NUP214	Known	8021	NUP214
+NUP93	Candidate	9688	NUP93
+NUP98	Known	4928	NUP98
+NUTM1	Known	256646	NUTM1
+NUTM2A	Known	728118	NUTM2A
+NUTM2B	Known	729262	NUTM2B
+NXF1	Candidate	10482	NXF1
+OBSCN	Candidate	84033	OBSCN
+OCRL	Candidate	4952	OCRL
+ODAM	Candidate	54959	ODAM
+ODF3L2	Candidate	284451	ODF3L2
+ODF4	Candidate	146852	ODF4
+OFD1	Candidate	8481	OFD1
+OLIG2	Known	10215	OLIG2
+OMA1	Candidate	115209	OMA1
+OMD	Known	4958	OMD
+OOSP2	Candidate	219990	OOSP2
+OR10A7	Candidate	121364	OR10A7
+OR10AG1	Candidate	282770	OR10AG1
+OR10G7	Candidate	390265	OR10G7
+OR10G9	Candidate	219870	OR10G9
+OR10R2	Candidate	343406	OR10R2
+OR11L1	Candidate	391189	OR11L1
+OR1M1	Candidate	125963	OR1M1
+OR2A2	Candidate	442361	OR2A2
+OR2A42	Candidate	402317	OR2A42
+OR2D2	Candidate	120776	OR2D2
+OR2L13	Candidate	284521	OR2L13
+OR2M4	Candidate	26245	OR2M4
+OR2T33	Candidate	391195	OR2T33
+OR2T35	Candidate	403244	OR2T35
+OR2T4	Candidate	127074	OR2T4
+OR2W3	Candidate	343171	OR2W3
+OR4A16	Candidate	81327	OR4A16
+OR4C13	Candidate	283092	OR4C13
+OR4C15	Candidate	81309	OR4C15
+OR4C46	Candidate	119749	OR4C46
+OR4C6	Candidate	219432	OR4C6
+OR4K1	Candidate	79544	OR4K1
+OR4K14	Candidate	122740	OR4K14
+OR4L1	Candidate	122742	OR4L1
+OR51I2	Candidate	390064	OR51I2
+OR52E8	Candidate	390079	OR52E8
+OR52N1	Candidate	79473	OR52N1
+OR5B17	Candidate	219965	OR5B17
+OR5L1	Candidate	219437	OR5L1
+OR5L2	Candidate	26338	OR5L2
+OR5T1	Candidate	390155	OR5T1
+OR6A2	Candidate	8590	OR6A2
+OR6K3	Candidate	391114	OR6K3
+OR8H2	Candidate	390151	OR8H2
+OR8K1	Candidate	390157	OR8K1
+OR9A2	Candidate	135924	OR9A2
+OSMR	Candidate	9180	OSMR
+OTOGL	Candidate	283310	OTOGL
+OTOP1	Candidate	133060	OTOP1
+OTUD7A	Candidate	161725	OTUD7A
+OVCH1	Candidate	341350	OVCH1
+OXA1L	Candidate	5018	OXA1L
+P2RY8	Known	286530	P2RY8
+P4HTM	Candidate	54681	P4HTM
+PABPC1	Known	26986	PABPC1
+PABPC1L	Candidate	80336	PABPC1L
+PACSIN1	Candidate	29993	PACSIN1
+PAFAH1B2	Known	5049	PAFAH1B2
+PAG1	Candidate	55824	PAG1
+PAIP1	Candidate	10605	PAIP1
+PAK3	Candidate	5063	PAK3
+PAK5	Candidate	57144	PAK5
+PALB2	Known	79728	PALB2
+PAN3	Candidate	255967	PAN3
+PAPD5	Candidate	64282	PAPD5
+PAPLN	Candidate	89932	PAPLN
+PARD3	Candidate	56288	PARD3
+PARD6B	Candidate	84612	PARD6B
+PARP4	Candidate	143	PARP4
+PASD1	Candidate	139135	PASD1
+PASK	Candidate	23178	PASK
+PATJ	Candidate	10207	PATJ
+PATZ1	Known	23598	PATZ1
+PAX2	Candidate	5076	PAX2
+PAX3	Known	5077	PAX3
+PAX5	Known	5079	PAX5
+PAX7	Known	5081	PAX7
+PAX8	Known	7849	PAX8
+PBRM1	Known	55193	PBRM1
+PBX1	Known	5087	PBX1
+PCBP1	Known	5093	PCBP1
+PCDH11X	Candidate	27328	PCDH11X
+PCDH15	Candidate	65217	PCDH15
+PCDH17	Candidate	27253	PCDH17
+PCDH18	Candidate	54510	PCDH18
+PCDH9	Candidate	5101	PCDH9
+PCDHB1	Candidate	29930	PCDHB1
+PCDHB6	Candidate	56130	PCDHB6
+PCDHB8	Candidate	56128	PCDHB8
+PCED1B	Candidate	91523	PCED1B
+PCLO	Candidate	27445	PCLO
+PCM1	Known	5108	PCM1
+PCNX4	Candidate	64430	PCNX4
+PCSK5	Candidate	5125	PCSK5
+PCSK6	Candidate	5046	PCSK6
+PDAP1	Candidate	11333	PDAP1
+PDCD1LG2	Known	80380	PDCD1LG2
+PDCD2L	Candidate	84306	PDCD2L
+PDCD6	Candidate	10016	PDCD6
+PDE6G	Candidate	5148	PDE6G
+PDE7B	Candidate	27115	PDE7B
+PDGFB	Known	5155	PDGFB
+PDGFC	Candidate	56034	PDGFC
+PDGFRA	Known	5156	PDGFRA
+PDGFRB	Known	5159	PDGFRB
+PDHB	Candidate	5162	PDHB
+PDIA4	Candidate	9601	PDIA4
+PDS5A	Candidate	23244	PDS5A
+PDS5B	Candidate	23047	PDS5B
+PDSS2	Candidate	57107	PDSS2
+PDXDC1	Candidate	23042	PDXDC1
+PDYN	Candidate	5173	PDYN
+PDZD2	Candidate	23037	PDZD2
+PDZRN3	Candidate	23024	PDZRN3
+PEAR1	Candidate	375033	PEAR1
+PEG3	Candidate	5178	PEG3
+PER1	Known	5187	PER1
+PERM1	Candidate	84808	PERM1
+PFAS	Candidate	5198	PFAS
+PFKP	Candidate	5214	PFKP
+PGAP2	Candidate	27315	PGAP2
+PGR	Candidate	5241	PGR
+PHC2	Candidate	1912	PHC2
+PHF3	Candidate	23469	PHF3
+PHF6	Known	84295	PHF6
+PHIP	Candidate	55023	PHIP
+PHLDA1	Candidate	22822	PHLDA1
+PHOX2B	Known	8929	PHOX2B
+PI4KA	Candidate	5297	PI4KA
+PICALM	Known	8301	PICALM
+PIEZO2	Candidate	63895	PIEZO2
+PIGT	Candidate	51604	PIGT
+PIK3AP1	Candidate	118788	PIK3AP1
+PIK3C2A	Candidate	5286	PIK3C2A
+PIK3C2B	Candidate	5287	PIK3C2B
+PIK3C2G	Candidate	5288	PIK3C2G
+PIK3C3	Candidate	5289	PIK3C3
+PIK3CA	Known	5290	PIK3CA
+PIK3CB	Known	5291	PIK3CB
+PIK3CD	Candidate	5293	PIK3CD
+PIK3CG	Candidate	5294	PIK3CG
+PIK3IP1	Candidate	113791	PIK3IP1
+PIK3R1	Known	5295	PIK3R1
+PIK3R2	Candidate	5296	PIK3R2
+PIK3R4	Candidate	30849	PIK3R4
+PIK3R5	Candidate	23533	PIK3R5
+PIK3R6	Candidate	146850	PIK3R6
+PIM1	Known	5292	PIM1
+PITPNM2	Candidate	57605	PITPNM2
+PKD1L2	Candidate	114780	PKD1L2
+PKHD1	Candidate	5314	PKHD1
+PKHD1L1	Candidate	93035	PKHD1L1
+PKP4	Candidate	8502	PKP4
+PLA2R1	Candidate	22925	PLA2R1
+PLAG1	Known	5324	PLAG1
+PLB1	Candidate	151056	PLB1
+PLCB4	Candidate	5332	PLCB4
+PLCD1	Candidate	5333	PLCD1
+PLCE1	Candidate	51196	PLCE1
+PLCG1	Known	5335	PLCG1
+PLCG2	Candidate	5336	PLCG2
+PLCH2	Candidate	9651	PLCH2
+PLEC	Candidate	5339	PLEC
+PLEKHA8	Candidate	84725	PLEKHA8
+PLSCR4	Candidate	57088	PLSCR4
+PLXNA2	Candidate	5362	PLXNA2
+PLXNA3	Candidate	55558	PLXNA3
+PLXNB2	Candidate	23654	PLXNB2
+PLXND1	Candidate	23129	PLXND1
+PML	Known	5371	PML
+PMS1	Known	5378	PMS1
+PMS2	Known	5395	PMS2
+PNKD	Candidate	25953	PNKD
+PNLIPRP3	Candidate	119548	PNLIPRP3
+PNN	Candidate	5411	PNN
+PNPLA7	Candidate	375775	PNPLA7
+PNRC1	Candidate	10957	PNRC1
+PODNL1	Candidate	79883	PODNL1
+POF1B	Candidate	79983	POF1B
+POLD1	Known	5424	POLD1
+POLE	Known	5426	POLE
+POLG	Known	5428	POLG
+POLQ	Known	10721	POLQ
+POLRMT	Candidate	5442	POLRMT
+PORCN	Candidate	64840	PORCN
+POT1	Known	25913	POT1
+POTEC	Candidate	388468	POTEC
+POTED	Candidate	317754	POTED
+POU2AF1	Known	5450	POU2AF1
+POU2F2	Candidate	5452	POU2F2
+POU5F1	Known	5460	POU5F1
+PPARD	Candidate	5467	PPARD
+PPARG	Known	5468	PPARG
+PPFIBP1	Known	8496	PPFIBP1
+PPIAL4G	Candidate	644591	PPIAL4G
+PPM1D	Known	8493	PPM1D
+PPM1J	Candidate	333926	PPM1J
+PPM1L	Candidate	151742	PPM1L
+PPP1R15A	Candidate	23645	PPP1R15A
+PPP1R3A	Candidate	5506	PPP1R3A
+PPP1R9A	Candidate	55607	PPP1R9A
+PPP2R1A	Known	5518	PPP2R1A
+PPP2R5A	Candidate	5525	PPP2R5A
+PPP3CA	Candidate	5530	PPP3CA
+PPP6C	Known	5537	PPP6C
+PPP6R2	Candidate	9701	PPP6R2
+PRB2	Candidate	653247	PRB2
+PRB4	Candidate	5545	PRB4
+PRCC	Known	5546	PRCC
+PRDM1	Known	639	PRDM1
+PRDM16	Known	63976	PRDM16
+PRDM2	Known	7799	PRDM2
+PRDM9	Candidate	56979	PRDM9
+PREX2	Known	80243	PREX2
+PRF1	Known	5551	PRF1
+PRG4	Candidate	10216	PRG4
+PRKAB2	Candidate	5565	PRKAB2
+PRKACA	Known	5566	PRKACA
+PRKAR1A	Known	5573	PRKAR1A
+PRKCB	Known	5579	PRKCB
+PRKCG	Candidate	5582	PRKCG
+PRKCI	Candidate	5584	PRKCI
+PRKCQ	Candidate	5588	PRKCQ
+PRKCZ	Candidate	5590	PRKCZ
+PRKD1	Candidate	5587	PRKD1
+PRKX	Candidate	5613	PRKX
+PRLR	Candidate	5618	PRLR
+PROKR2	Candidate	128674	PROKR2
+PROM1	Candidate	8842	PROM1
+PROSER1	Candidate	80209	PROSER1
+PRPF40B	Known	25766	PRPF40B
+PRRX1	Known	5396	PRRX1
+PRSS1	Candidate	5644	PRSS1
+PRUNE2	Candidate	158471	PRUNE2
+PRX	Candidate	57716	PRX
+PSIP1	Known	11168	PSIP1
+PTCH1	Known	5727	PTCH1
+PTCHD4	Candidate	442213	PTCHD4
+PTEN	Known	5728	PTEN
+PTGFR	Candidate	5737	PTGFR
+PTGFRN	Candidate	5738	PTGFRN
+PTK2	Candidate	5747	PTK2
+PTK2B	Candidate	2185	PTK2B
+PTK6	Known	5753	PTK6
+PTMA	Candidate	5757	PTMA
+PTN	Candidate	5764	PTN
+PTPDC1	Candidate	138639	PTPDC1
+PTPN1	Candidate	5770	PTPN1
+PTPN11	Known	5781	PTPN11
+PTPN12	Candidate	5782	PTPN12
+PTPN13	Known	5783	PTPN13
+PTPN14	Candidate	5784	PTPN14
+PTPN2	Candidate	5771	PTPN2
+PTPN22	Candidate	26191	PTPN22
+PTPN6	Known	5777	PTPN6
+PTPRB	Known	5787	PTPRB
+PTPRC	Known	5788	PTPRC
+PTPRD	Known	5789	PTPRD
+PTPRK	Known	5796	PTPRK
+PTPRO	Candidate	5800	PTPRO
+PTPRT	Known	11122	PTPRT
+PTPRU	Candidate	10076	PTPRU
+PVRIG	Candidate	79037	PVRIG
+PWWP2A	Known	114825	PWWP2A
+PXDN	Candidate	7837	PXDN
+PXMP4	Candidate	11264	PXMP4
+QKI	Known	9444	QKI
+RAB40A	Candidate	142684	RAB40A
+RAB42	Candidate	115273	RAB42
+RABEP1	Known	9135	RABEP1
+RAC1	Known	5879	RAC1
+RAD17	Known	5884	RAD17
+RAD21	Known	5885	RAD21
+RAD51B	Known	5890	RAD51B
+RADIL	Candidate	55698	RADIL
+RAF1	Known	5894	RAF1
+RAG1	Candidate	5896	RAG1
+RAG2	Candidate	5897	RAG2
+RALGDS	Known	5900	RALGDS
+RANBP2	Known	5903	RANBP2
+RANBP6	Candidate	26953	RANBP6
+RANBP9	Candidate	10048	RANBP9
+RAP1GDS1	Known	5910	RAP1GDS1
+RAPGEF1	Candidate	2889	RAPGEF1
+RAPGEF5	Candidate	9771	RAPGEF5
+RARA	Known	5914	RARA
+RASA1	Candidate	5921	RASA1
+RASAL1	Candidate	8437	RASAL1
+RASGEF1A	Candidate	221002	RASGEF1A
+RASGEF1C	Candidate	255426	RASGEF1C
+RASGRF2	Candidate	5924	RASGRF2
+RASGRP2	Candidate	10235	RASGRP2
+RASSF6	Candidate	166824	RASSF6
+RASSF8	Candidate	11228	RASSF8
+RB1	Known	5925	RB1
+RBBP6	Candidate	5930	RBBP6
+RBM10	Known	8241	RBM10
+RBM12	Candidate	10137	RBM12
+RBM15	Known	64783	RBM15
+RBM27	Candidate	54439	RBM27
+RBM39	Candidate	9584	RBM39
+RBMX	Candidate	27316	RBMX
+RBMXL3	Candidate	139804	RBMXL3
+RBPJ	Candidate	3516	RBPJ
+RCAN2	Candidate	10231	RCAN2
+RECQL4	Known	9401	RECQL4
+REL	Known	5966	REL
+RELA	Candidate	5970	RELA
+RELB	Candidate	5971	RELB
+RELN	Candidate	5649	RELN
+RET	Known	5979	RET
+REV3L	Candidate	5980	REV3L
+RFC1	Candidate	5981	RFC1
+RFLNA	Candidate	144347	RFLNA
+RFTN1	Candidate	23180	RFTN1
+RFWD3	Known	55159	RFWD3
+RFX6	Candidate	222546	RFX6
+RGL1	Candidate	23179	RGL1
+RGPD3	Known	653489	RGPD3
+RGS12	Candidate	6002	RGS12
+RGS7	Known	6000	RGS7
+RHBG	Candidate	57127	RHBG
+RHEB	Candidate	6009	RHEB
+RHOA	Known	387	RHOA
+RHOB	Candidate	388	RHOB
+RHOH	Known	399	RHOH
+RHPN2	Candidate	85415	RHPN2
+RICTOR	Candidate	253260	RICTOR
+RIMBP2	Candidate	23504	RIMBP2
+RIMS1	Candidate	22999	RIMS1
+RIMS2	Candidate	9699	RIMS2
+RIOK2	Candidate	55781	RIOK2
+RIPK1	Candidate	8737	RIPK1
+RIT1	Candidate	6016	RIT1
+RIT2	Candidate	6014	RIT2
+RMI2	Known	116028	RMI2
+RNF103	Candidate	7844	RNF103
+RNF111	Candidate	54778	RNF111
+RNF168	Candidate	165918	RNF168
+RNF20	Candidate	56254	RNF20
+RNF207	Candidate	388591	RNF207
+RNF213	Known	57674	RNF213
+RNF43	Known	54894	RNF43
+ROBO2	Known	6092	ROBO2
+ROS1	Known	6098	ROS1
+RP1L1	Candidate	94137	RP1L1
+RPGR	Candidate	6103	RPGR
+RPL10	Known	6134	RPL10
+RPL22	Known	6146	RPL22
+RPL5	Known	6125	RPL5
+RPN1	Known	6184	RPN1
+RPS13	Candidate	6207	RPS13
+RPS15	Candidate	6209	RPS15
+RPS2	Candidate	6187	RPS2
+RPS27	Candidate	6232	RPS27
+RPS6KA3	Candidate	6197	RPS6KA3
+RPTOR	Candidate	57521	RPTOR
+RRAS	Candidate	6237	RRAS
+RRAS2	Candidate	22800	RRAS2
+RREB1	Candidate	6239	RREB1
+RSBN1L	Candidate	222194	RSBN1L
+RSPH14	Candidate	27156	RSPH14
+RSPO2	Known	340419	RSPO2
+RSPO3	Known	84870	RSPO3
+RTL9	Candidate	57529	RTL9
+RTTN	Candidate	25914	RTTN
+RUFY1	Candidate	80230	RUFY1
+RUNX1	Known	861	RUNX1
+RUNX1T1	Known	862	RUNX1T1
+RXFP3	Candidate	51289	RXFP3
+RXRA	Candidate	6256	RXRA
+RYR1	Candidate	6261	RYR1
+RYR2	Candidate	6262	RYR2
+S100A7	Known	6278	S100A7
+S1PR1	Candidate	1901	S1PR1
+S1PR2	Candidate	9294	S1PR2
+SACS	Candidate	26278	SACS
+SAGE1	Candidate	55511	SAGE1
+SALL1	Candidate	6299	SALL1
+SALL3	Candidate	27164	SALL3
+SALL4	Known	57167	SALL4
+SAMD9L	Candidate	219285	SAMD9L
+SAMHD1	Candidate	25939	SAMHD1
+SAMM50	Candidate	25813	SAMM50
+SATB2	Candidate	23314	SATB2
+SAV1	Candidate	60485	SAV1
+SBDS	Known	51119	SBDS
+SBSN	Candidate	374897	SBSN
+SCAF4	Candidate	57466	SCAF4
+SCAPER	Candidate	49855	SCAPER
+SCN10A	Candidate	6336	SCN10A
+SCN11A	Candidate	11280	SCN11A
+SCN5A	Candidate	6331	SCN5A
+SCN9A	Candidate	6335	SCN9A
+SCUBE3	Candidate	222663	SCUBE3
+SDC4	Known	6385	SDC4
+SDHA	Known	6389	SDHA
+SDHAF2	Known	54949	SDHAF2
+SDHB	Known	6390	SDHB
+SDHC	Known	6391	SDHC
+SDHD	Known	6392	SDHD
+SDK1	Candidate	221935	SDK1
+SDK2	Candidate	54549	SDK2
+SELP	Candidate	6403	SELP
+SEMA3C	Candidate	10512	SEMA3C
+SEMA3E	Candidate	9723	SEMA3E
+SEMA5A	Candidate	9037	SEMA5A
+SEMA5B	Candidate	54437	SEMA5B
+SEMG1	Candidate	6406	SEMG1
+SEPTIN12	Candidate	124404	2012-09-01 00:00:00
+SEPTIN5	Known	5413	2005-09-01 00:00:00
+SEPTIN6	Known	23157	2006-09-01 00:00:00
+SEPTIN9	Known	10801	2009-09-01 00:00:00
+SERHL2	Candidate	253190	SERHL2
+SERPINA1	Candidate	5265	SERPINA1
+SERPINA12	Candidate	145264	SERPINA12
+SERPINB13	Candidate	5275	SERPINB13
+SERPING1	Candidate	710	SERPING1
+SET	Known	6418	SET
+SETBP1	Known	26040	SETBP1
+SETD1B	Known	23067	SETD1B
+SETD2	Known	29072	SETD2
+SETDB1	Candidate	9869	SETDB1
+SF1	Candidate	7536	SF1
+SF3B1	Known	23451	SF3B1
+SFPQ	Known	6421	SFPQ
+SFRP4	Known	6424	SFRP4
+SFXN4	Candidate	119559	SFXN4
+SGK1	Known	6446	SGK1
+SH2B3	Known	10019	SH2B3
+SH3GL1	Known	6455	SH3GL1
+SHANK1	Candidate	50944	SHANK1
+SHANK2	Candidate	22941	SHANK2
+SHKBP1	Candidate	92799	SHKBP1
+SHPRH	Candidate	257218	SHPRH
+SHQ1	Candidate	55164	SHQ1
+SHROOM3	Candidate	57619	SHROOM3
+SHTN1	Known	57698	SHTN1
+SI	Candidate	6476	SI
+SIGLEC8	Candidate	27181	SIGLEC8
+SIN3A	Candidate	25942	SIN3A
+SIN3B	Candidate	23309	SIN3B
+SIRPA	Known	140885	SIRPA
+SIRPB1	Candidate	10326	SIRPB1
+SIRPB2	Candidate	284759	SIRPB2
+SIRT4	Candidate	23409	SIRT4
+SIX1	Known	6495	SIX1
+SIX2	Known	10736	SIX2
+SKI	Known	6497	SKI
+SKP2	Candidate	6502	SKP2
+SLC12A6	Candidate	9990	SLC12A6
+SLC15A1	Candidate	6564	SLC15A1
+SLC15A2	Candidate	6565	SLC15A2
+SLC16A4	Candidate	9122	SLC16A4
+SLC17A5	Candidate	26503	SLC17A5
+SLC1A3	Candidate	6507	SLC1A3
+SLC1A6	Candidate	6511	SLC1A6
+SLC26A3	Candidate	1811	SLC26A3
+SLC29A2	Candidate	3177	SLC29A2
+SLC2A13	Candidate	114134	SLC2A13
+SLC34A2	Known	10568	SLC34A2
+SLC38A3	Candidate	10991	SLC38A3
+SLC38A8	Candidate	146167	SLC38A8
+SLC39A12	Candidate	221074	SLC39A12
+SLC44A3	Candidate	126969	SLC44A3
+SLC45A3	Known	85414	SLC45A3
+SLC4A10	Candidate	57282	SLC4A10
+SLC4A5	Candidate	57835	SLC4A5
+SLC5A3	Candidate	6526	SLC5A3
+SLC6A11	Candidate	6538	SLC6A11
+SLC6A15	Candidate	55117	SLC6A15
+SLC6A2	Candidate	6530	SLC6A2
+SLC6A3	Candidate	6531	SLC6A3
+SLC7A13	Candidate	157724	SLC7A13
+SLC7A6OS	Candidate	84138	SLC7A6OS
+SLC9A3R1	Candidate	9368	SLC9A3R1
+SLC9C2	Candidate	284525	SLC9C2
+SLCO1B1	Candidate	10599	SLCO1B1
+SLIT2	Candidate	9353	SLIT2
+SLITRK3	Candidate	22865	SLITRK3
+SLITRK5	Candidate	26050	SLITRK5
+SLITRK6	Candidate	84189	SLITRK6
+SLURP1	Candidate	57152	SLURP1
+SMAD2	Known	4087	SMAD2
+SMAD3	Known	4088	SMAD3
+SMAD4	Known	4089	SMAD4
+SMARCA1	Candidate	6594	SMARCA1
+SMARCA4	Known	6597	SMARCA4
+SMARCB1	Known	6598	SMARCB1
+SMARCD1	Known	6602	SMARCD1
+SMARCE1	Known	6605	SMARCE1
+SMC1A	Known	8243	SMC1A
+SMC1B	Candidate	27127	SMC1B
+SMC2	Candidate	10592	SMC2
+SMC3	Candidate	9126	SMC3
+SMC4	Candidate	10051	SMC4
+SMG1	Candidate	23049	SMG1
+SMG5	Candidate	23381	SMG5
+SMG6	Candidate	23293	SMG6
+SMG7	Candidate	9887	SMG7
+SMG8	Candidate	55181	SMG8
+SMO	Known	6608	SMO
+SMU1	Candidate	55234	SMU1
+SMURF2	Candidate	64750	SMURF2
+SND1	Known	27044	SND1
+SNED1	Candidate	25992	SNED1
+SNRK	Candidate	54861	SNRK
+SNRPA	Candidate	6626	SNRPA
+SNX19	Candidate	399979	SNX19
+SNX25	Candidate	83891	SNX25
+SNX29	Known	92017	SNX29
+SNX31	Candidate	169166	SNX31
+SNX7	Candidate	51375	SNX7
+SOAT1	Candidate	6646	SOAT1
+SOCS1	Known	8651	SOCS1
+SON	Candidate	6651	SON
+SORCS1	Candidate	114815	SORCS1
+SORCS2	Candidate	57537	SORCS2
+SOS1	Candidate	6654	SOS1
+SOX17	Candidate	64321	SOX17
+SOX2	Known	6657	SOX2
+SOX21	Known	11166	SOX21
+SOX5	Candidate	6660	SOX5
+SOX9	Known	6662	SOX9
+SPAG17	Candidate	200162	SPAG17
+SPANXN2	Candidate	494119	SPANXN2
+SPART	Candidate	23111	SPART
+SPATA18	Candidate	132671	SPATA18
+SPECC1	Known	92521	SPECC1
+SPEN	Known	23013	SPEN
+SPHK1	Candidate	8877	SPHK1
+SPHKAP	Candidate	80309	SPHKAP
+SPN	Candidate	6693	SPN
+SPOP	Known	8405	SPOP
+SPRR2B	Candidate	6701	SPRR2B
+SPRY3	Candidate	10251	SPRY3
+SPTA1	Candidate	6708	SPTA1
+SPTAN1	Candidate	6709	SPTAN1
+SPTB	Candidate	6710	SPTB
+SPTBN2	Candidate	6712	SPTBN2
+SPTBN4	Candidate	57731	SPTBN4
+SPTBN5	Candidate	51332	SPTBN5
+SRC	Known	6714	SRC
+SRCAP	Candidate	10847	SRCAP
+SRGAP3	Known	9901	SRGAP3
+SRPX	Candidate	8406	SRPX
+SRRT	Candidate	51593	SRRT
+SRSF1	Candidate	6426	SRSF1
+SRSF2	Known	6427	SRSF2
+SRSF3	Known	6428	SRSF3
+SS18	Known	6760	SS18
+SS18L1	Known	26039	SS18L1
+SSB	Candidate	6741	SSB
+SSH1	Candidate	54434	SSH1
+SSH3	Candidate	54961	SSH3
+SSX1	Known	6756	SSX1
+SSX2	Known	6757	SSX2
+SSX4	Known	6759	SSX4
+ST3GAL6	Candidate	10402	ST3GAL6
+ST6GAL2	Candidate	84620	ST6GAL2
+ST6GALNAC3	Candidate	256435	ST6GALNAC3
+STAG1	Known	10274	STAG1
+STAG2	Known	10735	STAG2
+STAT3	Known	6774	STAT3
+STAT4	Candidate	6775	STAT4
+STAT5B	Known	6777	STAT5B
+STAT6	Known	6778	STAT6
+STC1	Candidate	6781	STC1
+STIL	Known	6491	STIL
+STIM1	Candidate	6786	STIM1
+STK11	Known	6794	STK11
+STK11IP	Candidate	114790	STK11IP
+STK19	Candidate	8859	STK19
+STK26	Candidate	51765	STK26
+STK31	Candidate	56164	STK31
+STRADA	Candidate	92335	STRADA
+STRN	Known	6801	STRN
+STX2	Candidate	2054	STX2
+STYK1	Candidate	55359	STYK1
+SUFU	Known	51684	SUFU
+SULT1B1	Candidate	27284	SULT1B1
+SUZ12	Known	23512	SUZ12
+SWAP70	Candidate	23075	SWAP70
+SYK	Known	6850	SYK
+SYN2	Candidate	6854	SYN2
+SYNCRIP	Candidate	10492	SYNCRIP
+SYNE1	Candidate	23345	SYNE1
+SYNE2	Candidate	23224	SYNE2
+SYNE3	Candidate	161176	SYNE3
+SYNGR2	Candidate	9144	SYNGR2
+SYT10	Candidate	341359	SYT10
+SYT4	Candidate	6860	SYT4
+TAB3	Candidate	257397	TAB3
+TACC1	Candidate	6867	TACC1
+TAF1	Candidate	6872	TAF1
+TAF11	Candidate	6882	TAF11
+TAF15	Known	8148	TAF15
+TAF1L	Candidate	138474	TAF1L
+TAL1	Known	6886	TAL1
+TAL2	Known	6887	TAL2
+TAP1	Candidate	6890	TAP1
+TAS2R60	Candidate	338398	TAS2R60
+TBC1D12	Candidate	23232	TBC1D12
+TBC1D29	Candidate	26083	TBC1D29
+TBC1D32	Candidate	221322	TBC1D32
+TBC1D3B	Candidate	414059	TBC1D3B
+TBK1	Candidate	29110	TBK1
+TBL1XR1	Known	79718	TBL1XR1
+TBP	Candidate	6908	TBP
+TBR1	Candidate	10716	TBR1
+TBX18	Candidate	9096	TBX18
+TBX22	Candidate	50945	TBX22
+TBX3	Known	6926	TBX3
+TCEA1	Known	6917	TCEA1
+TCERG1	Candidate	10915	TCERG1
+TCF12	Known	6938	TCF12
+TCF3	Known	6929	TCF3
+TCF7	Candidate	6932	TCF7
+TCF7L2	Known	6934	TCF7L2
+TCHH	Candidate	7062	TCHH
+TCL1A	Known	8115	TCL1A
+TCP11	Candidate	6954	TCP11
+TCP11L2	Candidate	255394	TCP11L2
+TDG	Candidate	6996	TDG
+TDRD1	Candidate	56165	TDRD1
+TDRD10	Candidate	126668	TDRD10
+TEC	Known	7006	TEC
+TENM2	Candidate	57451	TENM2
+TEP1	Candidate	7011	TEP1
+TERT	Known	7015	TERT
+TET1	Known	80312	TET1
+TET2	Known	54790	TET2
+TET3	Candidate	200424	TET3
+TEX14	Candidate	56155	TEX14
+TEX15	Candidate	56154	TEX15
+TFAP2D	Candidate	83741	TFAP2D
+TFAP4	Candidate	7023	TFAP4
+TFDP1	Candidate	7027	TFDP1
+TFE3	Known	7030	TFE3
+TFEB	Known	7942	TFEB
+TFG	Known	10342	TFG
+TFPT	Known	29844	TFPT
+TFRC	Known	7037	TFRC
+TG	Candidate	7038	TG
+TGFA	Candidate	7039	TGFA
+TGFBR1	Candidate	7046	TGFBR1
+TGFBR2	Known	7048	TGFBR2
+TGFBR3	Candidate	7049	TGFBR3
+TGIF1	Candidate	7050	TGIF1
+TGM1	Candidate	7051	TGM1
+THAP12	Candidate	5612	THAP12
+THBS1	Candidate	7057	THBS1
+THBS2	Candidate	7058	THBS2
+THRAP3	Known	9967	THRAP3
+THSD7A	Candidate	221981	THSD7A
+THSD7B	Candidate	80731	THSD7B
+TIMM17A	Candidate	10440	TIMM17A
+TKTL2	Candidate	84076	TKTL2
+TLE1	Candidate	7088	TLE1
+TLE4	Candidate	7091	TLE4
+TLL1	Candidate	7092	TLL1
+TLL2	Candidate	7093	TLL2
+TLR2	Candidate	7097	TLR2
+TLR4	Candidate	7099	TLR4
+TLR5	Candidate	7100	TLR5
+TLR6	Candidate	10333	TLR6
+TLR7	Candidate	51284	TLR7
+TLR9	Candidate	54106	TLR9
+TLX1	Known	3195	TLX1
+TLX3	Known	30012	TLX3
+TM4SF18	Candidate	116441	TM4SF18
+TM9SF1	Candidate	10548	TM9SF1
+TMCO4	Candidate	255104	TMCO4
+TMEM127	Known	55654	TMEM127
+TMEM132B	Candidate	114795	TMEM132B
+TMEM132D	Candidate	121256	TMEM132D
+TMEM147	Candidate	10430	TMEM147
+TMEM199	Candidate	147007	TMEM199
+TMEM201	Candidate	199953	TMEM201
+TMEM216	Candidate	51259	TMEM216
+TMEM220	Candidate	388335	TMEM220
+TMEM243	Candidate	79161	TMEM243
+TMEM30A	Candidate	55754	TMEM30A
+TMEM40	Candidate	55287	TMEM40
+TMEM99	Candidate	147184	TMEM99
+TMPRSS11A	Candidate	339967	TMPRSS11A
+TMPRSS11D	Candidate	9407	TMPRSS11D
+TMPRSS13	Candidate	84000	TMPRSS13
+TMPRSS2	Known	7113	TMPRSS2
+TMSB4X	Candidate	7114	TMSB4X
+TMTC2	Candidate	160335	TMTC2
+TMTC3	Candidate	160418	TMTC3
+TNC	Known	3371	TNC
+TNF	Candidate	7124	TNF
+TNFAIP3	Known	7128	TNFAIP3
+TNFAIP6	Candidate	7130	TNFAIP6
+TNFRSF10A	Candidate	8797	TNFRSF10A
+TNFRSF14	Known	8764	TNFRSF14
+TNFRSF17	Known	608	TNFRSF17
+TNFRSF1B	Candidate	7133	TNFRSF1B
+TNFSF10	Candidate	8743	TNFSF10
+TNFSF8	Candidate	944	TNFSF8
+TNN	Candidate	63923	TNN
+TNR	Candidate	7143	TNR
+TNRC6A	Candidate	27327	TNRC6A
+TOP1	Known	7150	TOP1
+TOX	Candidate	9760	TOX
+TP53	Known	7157	TP53
+TP53BP1	Candidate	7158	TP53BP1
+TP53BP2	Candidate	7159	TP53BP2
+TP53INP1	Candidate	94241	TP53INP1
+TP63	Known	8626	TP63
+TP73	Candidate	7161	TP73
+TPM3	Known	7170	TPM3
+TPM4	Known	7171	TPM4
+TPO	Candidate	7173	TPO
+TPR	Known	7175	TPR
+TPTE2	Candidate	93492	TPTE2
+TPX2	Candidate	22974	TPX2
+TRAF2	Candidate	7186	TRAF2
+TRAF3	Candidate	7187	TRAF3
+TRAF5	Candidate	7188	TRAF5
+TRAF6	Candidate	7189	TRAF6
+TRAF7	Known	84231	TRAF7
+TRAK1	Candidate	22906	TRAK1
+TRERF1	Candidate	55809	TRERF1
+TRHDE	Candidate	29953	TRHDE
+TRIM23	Candidate	373	TRIM23
+TRIM24	Known	8805	TRIM24
+TRIM27	Known	5987	TRIM27
+TRIM33	Known	51592	TRIM33
+TRIM37	Candidate	4591	TRIM37
+TRIM48	Candidate	79097	TRIM48
+TRIM51	Candidate	84767	TRIM51
+TRIM58	Candidate	25893	TRIM58
+TRIO	Candidate	7204	TRIO
+TRIOBP	Candidate	11078	TRIOBP
+TRIP11	Known	9321	TRIP11
+TRIP12	Candidate	9320	TRIP12
+TRO	Candidate	7216	TRO
+TROVE2	Candidate	6738	TROVE2
+TRPA1	Candidate	8989	TRPA1
+TRPM1	Candidate	4308	TRPM1
+TRPM2	Candidate	7226	TRPM2
+TRPM3	Candidate	80036	TRPM3
+TRPS1	Candidate	7227	TRPS1
+TRPV5	Candidate	56302	TRPV5
+TRPV6	Candidate	55503	TRPV6
+TRRAP	Known	8295	TRRAP
+TSC1	Known	7248	TSC1
+TSC2	Known	7249	TSC2
+TSC22D1	Candidate	8848	TSC22D1
+TSHR	Known	7253	TSHR
+TSHZ2	Candidate	128553	TSHZ2
+TSHZ3	Candidate	57616	TSHZ3
+TSPEAR	Candidate	54084	TSPEAR
+TSPYL2	Candidate	64061	TSPYL2
+TTK	Candidate	7272	TTK
+TTLL5	Candidate	23093	TTLL5
+TTLL9	Candidate	164395	TTLL9
+TTN	Candidate	7273	TTN
+TUBA3C	Candidate	7278	TUBA3C
+TUBGCP6	Candidate	85378	TUBGCP6
+TWNK	Candidate	56652	TWNK
+TXNDC8	Candidate	255220	TXNDC8
+TXNIP	Candidate	10628	TXNIP
+TYRP1	Candidate	7306	TYRP1
+TYSND1	Candidate	219743	TYSND1
+U2AF1	Known	7307	U2AF1
+U2AF2	Candidate	11338	U2AF2
+UACA	Candidate	55075	UACA
+UBA2	Candidate	10054	UBA2
+UBA6	Candidate	55236	UBA6
+UBB	Candidate	7314	UBB
+UBE2A	Candidate	7319	UBE2A
+UBE2D1	Candidate	7321	UBE2D1
+UBR1	Candidate	197131	UBR1
+UBR3	Candidate	130507	UBR3
+UBR5	Known	51366	UBR5
+UCHL5	Candidate	51377	UCHL5
+UGT2A3	Candidate	79799	UGT2A3
+UGT2B10	Candidate	7365	UGT2B10
+ULK2	Candidate	9706	ULK2
+UNC13C	Candidate	440279	UNC13C
+UNC5C	Candidate	8633	UNC5C
+UNC5D	Candidate	137970	UNC5D
+UNC80	Candidate	285175	UNC80
+UNCX	Candidate	340260	UNCX
+URB2	Candidate	9816	URB2
+USH2A	Candidate	7399	USH2A
+USP10	Candidate	9100	USP10
+USP13	Candidate	8975	USP13
+USP16	Candidate	10600	USP16
+USP25	Candidate	29761	USP25
+USP28	Candidate	57646	USP28
+USP29	Candidate	57663	USP29
+USP31	Candidate	57478	USP31
+USP44	Known	84101	USP44
+USP5	Candidate	8078	USP5
+USP6	Known	9098	USP6
+USP7	Candidate	7874	USP7
+USP8	Known	9101	USP8
+USP9X	Candidate	8239	USP9X
+UTP20	Candidate	27340	UTP20
+VANGL1	Candidate	81839	VANGL1
+VARS2	Candidate	57176	VARS2
+VAV1	Known	7409	VAV1
+VCAN	Candidate	1462	VCAN
+VCX3B	Candidate	425054	VCX3B
+VEZF1	Candidate	7716	VEZF1
+VHL	Known	7428	VHL
+VILL	Candidate	50853	VILL
+VMA21	Candidate	203547	VMA21
+VN1R4	Candidate	317703	VN1R4
+VPS13B	Candidate	157680	VPS13B
+VTI1A	Known	143187	VTI1A
+VWA7	Candidate	80737	VWA7
+VWF	Candidate	7450	VWF
+WAC	Candidate	51322	WAC
+WAPL	Candidate	23063	WAPL
+WAS	Known	7454	WAS
+WASF3	Candidate	10810	WASF3
+WDCP	Known	80304	WDCP
+WDFY3	Candidate	23001	WDFY3
+WDR12	Candidate	55759	WDR12
+WDR24	Candidate	84219	WDR24
+WDR45	Candidate	11152	WDR45
+WDR64	Candidate	128025	WDR64
+WDR75	Candidate	84128	WDR75
+WDR86	Candidate	349136	WDR86
+WDTC1	Candidate	23038	WDTC1
+WIF1	Known	11197	WIF1
+WIPF2	Candidate	147179	WIPF2
+WNK1	Candidate	65125	WNK1
+WNK2	Known	65268	WNK2
+WNT2	Candidate	7472	WNT2
+WNT5B	Candidate	81029	WNT5B
+WRN	Known	7486	WRN
+WT1	Known	7490	WT1
+WWP1	Candidate	11059	WWP1
+WWTR1	Known	25937	WWTR1
+XBP1	Candidate	7494	XBP1
+XIRP2	Candidate	129446	XIRP2
+XPA	Known	7507	XPA
+XPC	Known	7508	XPC
+XPNPEP2	Candidate	7512	XPNPEP2
+XPO1	Known	7514	XPO1
+XPO4	Candidate	64328	XPO4
+XRN1	Candidate	54464	XRN1
+YEATS4	Candidate	8089	YEATS4
+YTHDF2	Candidate	51441	YTHDF2
+YWHAE	Known	7531	YWHAE
+ZAN	Candidate	7455	ZAN
+ZBTB16	Known	7704	ZBTB16
+ZBTB20	Candidate	26137	ZBTB20
+ZBTB5	Candidate	9925	ZBTB5
+ZBTB7A	Candidate	51341	ZBTB7A
+ZBTB7B	Candidate	51043	ZBTB7B
+ZC3H12A	Candidate	80149	ZC3H12A
+ZCCHC12	Candidate	170261	ZCCHC12
+ZCCHC8	Known	55596	ZCCHC8
+ZDBF2	Candidate	57683	ZDBF2
+ZDHHC4	Candidate	55146	ZDHHC4
+ZEB1	Known	6935	ZEB1
+ZEB2	Candidate	9839	ZEB2
+ZFHX3	Known	463	ZFHX3
+ZFHX4	Candidate	79776	ZFHX4
+ZFP36L1	Candidate	677	ZFP36L1
+ZFP36L2	Candidate	678	ZFP36L2
+ZFP91	Candidate	80829	ZFP91
+ZFR2	Candidate	23217	ZFR2
+ZFX	Candidate	7543	ZFX
+ZG16	Candidate	653808	ZG16
+ZHX2	Candidate	22882	ZHX2
+ZIC1	Candidate	7545	ZIC1
+ZIC3	Candidate	7547	ZIC3
+ZIC4	Candidate	84107	ZIC4
+ZMIZ1	Candidate	57178	ZMIZ1
+ZMYM2	Known	7750	ZMYM2
+ZMYM3	Known	9203	ZMYM3
+ZMYND10	Candidate	51364	ZMYND10
+ZNF133	Candidate	7692	ZNF133
+ZNF180	Candidate	7733	ZNF180
+ZNF208	Candidate	7757	ZNF208
+ZNF217	Candidate	7764	ZNF217
+ZNF226	Candidate	7769	ZNF226
+ZNF227	Candidate	7770	ZNF227
+ZNF28	Candidate	7576	ZNF28
+ZNF292	Candidate	23036	ZNF292
+ZNF331	Known	55422	ZNF331
+ZNF362	Candidate	149076	ZNF362
+ZNF384	Known	171017	ZNF384
+ZNF429	Known	353088	ZNF429
+ZNF462	Candidate	58499	ZNF462
+ZNF469	Candidate	84627	ZNF469
+ZNF471	Candidate	57573	ZNF471
+ZNF479	Known	90827	ZNF479
+ZNF483	Candidate	158399	ZNF483
+ZNF497	Candidate	162968	ZNF497
+ZNF521	Known	25925	ZNF521
+ZNF536	Candidate	9745	ZNF536
+ZNF572	Candidate	137209	ZNF572
+ZNF595	Candidate	152687	ZNF595
+ZNF608	Candidate	57507	ZNF608
+ZNF620	Candidate	253639	ZNF620
+ZNF638	Candidate	27332	ZNF638
+ZNF658	Candidate	26149	ZNF658
+ZNF668	Candidate	79759	ZNF668
+ZNF677	Candidate	342926	ZNF677
+ZNF687	Candidate	57592	ZNF687
+ZNF750	Candidate	79755	ZNF750
+ZNF765	Candidate	91661	ZNF765
+ZNF770	Candidate	54989	ZNF770
+ZNF804A	Candidate	91752	ZNF804A
+ZNF804B	Candidate	219578	ZNF804B
+ZNF823	Candidate	55552	ZNF823
+ZNF830	Candidate	91603	ZNF830
+ZNF831	Candidate	128611	ZNF831
+ZNF844	Candidate	284391	ZNF844
+ZNF99	Candidate	7652	ZNF99
+ZNRF3	Known	84133	ZNRF3
+ZRANB3	Candidate	84083	ZRANB3
+ZRSR2	Known	8233	ZRSR2
+ZSWIM3	Candidate	140831	ZSWIM3
+ZWILCH	Candidate	55055	ZWILCH
+ZZEF1	Candidate	23140	ZZEF1
